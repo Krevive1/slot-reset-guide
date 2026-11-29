@@ -44,6 +44,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkOfferIds: ["bookwalkerTokyoGhoul", "mangazenkanTokyoGhoul30", "rentaTokyoGhoul", "dmmBooksTokyoGhoul"],
     relatedReadings: [
       {
+        href: "/articles/tokyo-ghoul-bites-rareyaku-video-sns-topic",
+        label: "L東京喰種のBITESでレア役連発も終了？「不利益」で超BITESならずの実戦動画が話題",
+      },
+      {
         href: "/articles/spiky-bites-teaser-sns-topic",
         label: "スパイキーが新機種の特報映像を公開｜「BITES」「魔王降臨」に“東京喰種2？”の声",
       },

@@ -275,6 +275,15 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/bancho-banzuke-news.webp",
   },
   {
+    slug: "tokyo-ghoul-bites-rareyaku-video-sns-topic",
+    title: "L東京喰種のBITESでレア役連発も終了？｜「不利益」で超BITESならずの実戦動画が248万表示で話題",
+    description:
+      "L東京喰種の実戦動画が2026年11月28日にXへ投稿され、約249万回表示されています。画面には「決着をつけろ!!」「超BITESに昇格!?」の表示があり、レア役を引いても通らなかった展開に「不利益」「デキレ」などの反応が集まりました。動画で確認できることと、SNSの反応を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-11-29",
+    heroImage: "/images/articles/tokyo-ghoul-bites-rareyaku-video-sns-topic.webp",
+  },
+  {
     slug: "spiky-bites-teaser-sns-topic",
     title: "スパイキーが新機種の特報映像を公開｜「BITES」「ついに魔王降臨」に“東京喰種2？”とSNSで予想が過熱",
     description:
