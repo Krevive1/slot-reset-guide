@@ -7,9 +7,9 @@ import ShareButtons from "@/components/site/ShareButtons";
 import { buildBreadcrumbJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/jsonld";
 import { SITE_URL } from "@/lib/site";
 
-const title = "小役カウンターとは？カチカチくんの使い方・選び方";
+const title = "カチカチくんとは？小役カウンターの使い方・リセットボタンの選び方【初心者向け】";
 const description =
-  "パチスロの実戦で使われる手持ちの小役カウンター「カチカチくん」について、何を数える道具なのか、スマホアプリとの違い、使う場面や注意点を初心者向けに整理しました。";
+  "パチスロの実戦で使う小役カウンター「カチカチくん」の使い方を初心者向けに解説。桁数・音の有無・リセットボタンの位置など選び方のポイント、スマホアプリとの違いも整理しました。";
 const url = `${SITE_URL}/articles/kachikachi-kun`;
 
 export const metadata: Metadata = {
