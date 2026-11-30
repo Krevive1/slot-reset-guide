@@ -275,6 +275,15 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/bancho-banzuke-news.webp",
   },
   {
+    slug: "bancho-banzuke-cho-bancho-bonus-sns-topic",
+    title: "押忍！番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも",
+    description:
+      "12月7日導入予定の「押忍！番長番付」で、フリーズから突入する「超番長ボーナス」の動画がXで約65万回表示され話題になっています。試打記事では期待枚数約3500枚・獲得約500枚＋αとされる一方、発生条件や確率は公式未発表です。分かっていることと、SNSの反応を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-11-30",
+    heroImage: "/images/articles/bancho-banzuke-cho-bancho-bonus-sns-topic.webp",
+  },
+  {
     slug: "tokyo-ghoul-bites-rareyaku-video-sns-topic",
     title: "L東京喰種のBITESでレア役連発も終了？｜「不利益」で超BITESならずの実戦動画が248万表示で話題",
     description:

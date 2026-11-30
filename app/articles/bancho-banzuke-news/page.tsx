@@ -162,6 +162,15 @@ export default function BanchoBanzukeNewsPage() {
           <li>導入台数・正式な公式サイト情報</li>
         </ul>
 
+        <div className="article-link-box">
+          <p>
+            <strong>続報：</strong>
+            <Link href="/articles/bancho-banzuke-cho-bancho-bonus-sns-topic">
+              押忍！番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも
+            </Link>
+          </p>
+        </div>
+
         <h2>まとめ</h2>
         <p>
           押忍！番長番付は、ティザーPVだけですでに大きな注目を集めている新台です。2026年12月7日の導入まで時間はありますが、V図柄採用やスポーツ・お祭りモチーフといった気になる要素はすでに出そろっています。

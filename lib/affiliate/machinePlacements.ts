@@ -92,6 +92,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     relatedReadings: [
       {
+        href: "/articles/bancho-banzuke-cho-bancho-bonus-sns-topic",
+        label: "番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも",
+      },
+      {
         href: "/articles/bancho-banzuke-news",
         label: "新台ニュース：番長番付、2026年12月導入予定｜ティザーPV・V図柄",
       },
@@ -100,6 +104,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "banchou-3": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     relatedReadings: [
+      {
+        href: "/articles/bancho-banzuke-cho-bancho-bonus-sns-topic",
+        label: "番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも",
+      },
       {
         href: "/articles/bancho-banzuke-news",
         label: "新台ニュース：番長番付、2026年12月導入予定｜ティザーPV・V図柄",
