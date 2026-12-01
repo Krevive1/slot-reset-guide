@@ -44,6 +44,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkOfferIds: ["bookwalkerTokyoGhoul", "mangazenkanTokyoGhoul30", "rentaTokyoGhoul", "dmmBooksTokyoGhoul"],
     relatedReadings: [
       {
+        href: "/articles/goul-enen-3700-column",
+        label: "実践記録：「今日は行かないでおこう」と3回唱えた日に、東京喰種と炎炎で3700枚出た話",
+      },
+      {
         href: "/articles/tokyo-ghoul-bites-rareyaku-video-sns-topic",
         label: "L東京喰種のBITESでレア役連発も終了？「不利益」で超BITESならずの実戦動画が話題",
       },

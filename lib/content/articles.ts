@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "goul-enen-3700-column",
+    title: "「今日は行かないでおこう」と3回唱えた日に、東京喰種と炎炎で3700枚出た話",
+    description:
+      "「今日は行かないでおこう」と自問自答した末に、気づけばいつものホールへ。東京喰種のバトル天井、初打ちの炎炎ノ消防隊2で上位ATに遅れて気づく事件を経て、最後は残り4枚から有馬に勝利した実践記録です。",
+    category: "column",
+    publishedAt: "2026-12-02",
+    heroImage: "/images/articles/goul-enen-3700-column.webp",
+  },
+  {
     slug: "magical-halloween-new-title-sns-topic",
     title: "マジカルハロウィン新タイトルが型式試験の「本命スペック」に適合｜コナミ公式「今度のマジハロは超デカい」、機種名は未公表",
     description:
