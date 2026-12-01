@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "magical-halloween-new-title-sns-topic",
+    title: "マジカルハロウィン新タイトルが型式試験の「本命スペック」に適合｜コナミ公式「今度のマジハロは超デカい」、機種名は未公表",
+    description:
+      "コナミアミューズメント公式が2026年11月30日、パチスロ「マジカルハロウィン」シリーズの新タイトルが型式試験の本命スペックに適合したとXで発表しました。「今度のマジハロは超デカい」というコメントと「マジカルハロウィン20周年」のハッシュタグが添えられていますが、機種名・導入時期・スペックの詳細はまだ公表されていません。公式投稿の内容と、Xでの反応を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-01",
+    heroImage: "/images/articles/magical-halloween-new-title-sns-topic.webp",
+  },
+  {
     slug: "excel-japan-tekken6-shuushi-sns-topic",
     title: "エクセルジャパン班長が鉄拳6の収支を公開｜58,508件・約9,780万円と本人が報告",
     description:

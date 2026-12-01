@@ -169,7 +169,15 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "animal-slot-dotch": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   "big-dream-golden-pusher": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   "chibariyo-2": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
-  "magical-halloween-8": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
+  "magical-halloween-8": {
+    offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
+    relatedReadings: [
+      {
+        href: "/articles/magical-halloween-new-title-sns-topic",
+        label: "マジカルハロウィン新タイトルが型式試験の「本命スペック」に適合｜コナミ公式が発表",
+      },
+    ],
+  },
   "zettai-shougeki-4": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   "lotis": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   // Group A (original-work-linked), phase 1 of the follow-up rollout. Common
