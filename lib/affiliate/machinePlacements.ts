@@ -194,6 +194,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "koukaku-kidoutai-sac-2045": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["bookwalkerKoukaku"],
+    relatedReadings: [
+      {
+        href: "/articles/koukaku-tachikoma-7200-sns-topic",
+        label: "「タチコマ大暴走」で+7200枚？｜実戦画像が42万表示で話題",
+      },
+    ],
   },
   "bakemonogatari": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],

@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "koukaku-tachikoma-7200-sns-topic",
+    title: "スマスロ攻殻機動隊「タチコマ大暴走」で+7200枚？｜実戦画像が42万表示、「この記録超えれる方いますか」と話題",
+    description:
+      "2026年11月29日、スマスロ攻殻機動隊の画面に「TOTAL +7200」と表示された実戦画像がXに投稿され、約42万回表示されています。投稿で確認できることと、電脳RUSHの公開されている仕様、SNSの反応を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-02",
+    heroImage: "/images/articles/koukaku-tachikoma-7200-sns-topic.webp",
+  },
+  {
     slug: "goul-enen-3700-column",
     title: "「今日は行かないでおこう」と3回唱えた日に、東京喰種と炎炎で3700枚出た話",
     description:
