@@ -243,6 +243,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkFeaturedCount: 2,
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["bookwalkerKanojoOkarishimasu", "mangazenkanKanojoOkarishimasu45"],
+    relatedReadings: [
+      {
+        href: "/articles/kanojo-okarishimasu-reg-mizugi-pattern",
+        label: "REGULAR BONUS中の「水着キャラ」出現タイミングに関する公式言及はこちら",
+      },
+    ],
   },
   "golden-kamuy": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
