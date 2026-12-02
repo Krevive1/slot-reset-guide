@@ -176,7 +176,12 @@ export default function NewSlotScheduleDecJanPage() {
             <strong>L アサルトリリィ</strong>：機械割は97.5％〜112.5％と掲載されています。
           </li>
           <li>
-            <strong>スマスロ ゼーガペインETR</strong>・<strong>L アカマター</strong>：機械割などのスペックは、この時点では確認できていません。
+            <strong>スマスロ ゼーガペインETR</strong>：天井・設定変更時の恩恵を
+            <Link href="/machines/zegapain-etr">機種ページ</Link>
+            にまとめています。
+          </li>
+          <li>
+            <strong>L アカマター</strong>：機械割などのスペックは、この時点では確認できていません。
           </li>
         </ul>
 
