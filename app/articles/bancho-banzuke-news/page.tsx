@@ -18,7 +18,7 @@ const description =
 const url = `${SITE_URL}/articles/bancho-banzuke-news`;
 const heroImage = "/images/articles/bancho-banzuke-news.webp";
 const publishedAt = "2026-09-04";
-const updatedAt = "2026-09-04";
+const updatedAt = "2026-12-03";
 
 export const metadata: Metadata = {
   title,
@@ -114,6 +114,14 @@ export default function BanchoBanzukeNewsPage() {
         <p>
           導入時期は<strong>2026年12月7日予定</strong>です。複数の業界系情報サイトで同じ日付が報じられており、比較的信頼度の高い情報といえます。ただし、正式な公式発表による確定ではないため、変更の可能性はあります。
         </p>
+        <div className="article-link-box">
+          <p>
+            <strong>天井・リセット恩恵の詳細情報を公開中：</strong>
+            <Link href="/machines/banchou-banzuke">
+              押忍！番長番付の機種ページ（天井CZ間900pt・AT間999G＋α、設定変更時599G＋αに短縮など）
+            </Link>
+          </p>
+        </div>
 
         <h2>今回の注目ポイント：V図柄</h2>
         <p>
@@ -199,6 +207,7 @@ export default function BanchoBanzukeNewsPage() {
         <div className="article-link-box">
           <p>番長シリーズの他の機種については、以下のページもあわせてご覧ください。</p>
           <ul>
+            <li><Link href="/machines/banchou-banzuke">押忍！番長番付の機種ページ</Link></li>
             <li><Link href="/machines/iza-bancho">Lいざ！番長の機種ページ</Link></li>
             <li><Link href="/machines/banchou-3">押忍！番長3の機種ページ</Link></li>
           </ul>
