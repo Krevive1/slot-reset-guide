@@ -180,6 +180,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/magical-halloween-new-title-sns-topic",
         label: "マジカルハロウィン新タイトルが型式試験の「本命スペック」に適合｜コナミ公式が発表",
       },
+      {
+        href: "/articles/magical-halloween-9-teaser-pv-sns-topic",
+        label: "「マジカルハロウィン９」ティザーPV公開｜20周年記念タイトル、機種名が判明",
+      },
     ],
   },
   "zettai-shougeki-4": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },

@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "magical-halloween-9-teaser-pv-sns-topic",
+    title: "「マジカルハロウィン９」ティザーPV公開｜20周年記念タイトル、機種名が判明し筐体画像も話題に",
+    description:
+      "コナミアミューズメント公式が2026年12月4日、スマスロ「マジカルハロウィン９」のティザーPVを公開しました。12月1日の記事で「機種名は未公表」だった新タイトルの名前が判明した形です。公式投稿で確認できること、筐体画像への反応、検定通過の報告、まだ発表されていない情報を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-04",
+    heroImage: "/images/articles/magical-halloween-9-teaser-pv-sns-topic.webp",
+  },
+  {
     slug: "koukaku-tachikoma-7200-sns-topic",
     title: "スマスロ攻殻機動隊「タチコマ大暴走」で+7200枚？｜実戦画像が42万表示、「この記録超えれる方いますか」と話題",
     description:

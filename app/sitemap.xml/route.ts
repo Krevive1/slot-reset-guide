@@ -32,6 +32,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/monkey-paramount-neighbor-column", lastModified: "2026-07-28", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/koukaku-tachikoma-7200-sns-topic", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/goul-enen-3700-column", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.5 },
+  { path: "/articles/magical-halloween-9-teaser-pv-sns-topic", lastModified: "2026-12-04", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/tokyo-ghoul-jiro-8586-column", lastModified: "2026-08-03", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/monkey-turn-red-news", lastModified: "2026-11-17", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/basilisk-4-news", lastModified: "2026-08-22", changeFrequency: "weekly", priority: 0.5 },
