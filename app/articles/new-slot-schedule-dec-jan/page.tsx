@@ -173,7 +173,9 @@ export default function NewSlotScheduleDecJanPage() {
             <strong>スマスロ 快盗天使ツインエンジェル2</strong>：機械割は99.4％〜110.8％（完全攻略時）と掲載されています。
           </li>
           <li>
-            <strong>L アサルトリリィ</strong>：機械割は97.5％〜112.5％と掲載されています。
+            <strong>L アサルトリリィ</strong>：機械割97.5％〜112.5％、天井・設定変更時の恩恵を
+            <Link href="/machines/assault-lily">機種ページ</Link>
+            にまとめています（2026年12月4日時点、単独媒体の情報）。
           </li>
           <li>
             <strong>スマスロ ゼーガペインETR</strong>：天井・設定変更時の恩恵を
