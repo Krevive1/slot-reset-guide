@@ -184,6 +184,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/magical-halloween-9-teaser-pv-sns-topic",
         label: "「マジカルハロウィン９」ティザーPV公開｜20周年記念タイトル、機種名が判明",
       },
+      {
+        href: "/articles/magical-halloween-9-official-release-sns-topic",
+        label: "コナミが「マジカルハロウィン９」を正式発表｜導入は2027年3月予定",
+      },
     ],
   },
   "zettai-shougeki-4": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },

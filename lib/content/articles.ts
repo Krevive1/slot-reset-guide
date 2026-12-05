@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "magical-halloween-9-official-release-sns-topic",
+    title: "コナミが「マジカルハロウィン９」を正式発表｜セット管理を継承、新状態「ドデカボゾーン」「心鬼闘祓」を搭載し導入は2027年3月予定",
+    description:
+      "コナミアミューズメントが2026年12月4日、スマスロ「マジカルハロウィン９」の発売を正式に発表しました。公式ニュースリリースで確認できるゲーム性の概要と導入時期、SNSで紹介されているスペック数値、まだ確認できていない情報を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-05",
+    heroImage: "/images/articles/magical-halloween-9-official-release-sns-topic.webp",
+  },
+  {
     slug: "magical-halloween-9-teaser-pv-sns-topic",
     title: "「マジカルハロウィン９」ティザーPV公開｜20周年記念タイトル、機種名が判明し筐体画像も話題に",
     description:
