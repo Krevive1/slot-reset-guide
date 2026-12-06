@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "maruhan-takajo-isomaru-asaichi-crowd-sns-topic",
+    title: "マルハン高城店のいそまるさん来店で朝イチ大混雑｜抽選は930名で締め切り、周辺の渋滞や駐車を巡る投稿がXで話題に",
+    description:
+      "2026年12月6日、大分のマルハン高城店で19周年イベントとして行われたいそまるさんの実践来店。朝イチから大勢が並び、周辺の混雑や駐車を巡る投稿が広がっています。店舗の告知とXの投稿を、確認できる範囲で中立に整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-06",
+    heroImage: "/images/articles/maruhan-takajo-isomaru-asaichi-crowd-sns-topic.webp",
+  },
+  {
     slug: "magical-halloween-9-official-release-sns-topic",
     title: "コナミが「マジカルハロウィン９」を正式発表｜セット管理を継承、新状態「ドデカボゾーン」「心鬼闘祓」を搭載し導入は2027年3月予定",
     description:
