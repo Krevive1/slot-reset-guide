@@ -357,9 +357,9 @@ export const articles: ArticleMeta[] = [
   },
   {
     slug: "hokuto-gekito-teaser-sns-topic",
-    title: "「スマスロ 北斗の拳 激闘」超ティザー映像公開｜2027年3月導入予定、適合の速報にSNSで反響",
+    title: "スマスロ北斗の拳 激闘の導入日はいつ？2027年3月予定｜超ティザー・適合情報",
     description:
-      "サミーが2026年11月26日、「スマスロ 北斗の拳 激闘」の超ティザー映像を公開しました。公式YouTubeの概要欄では2027年3月導入予定とされています。公式で確認できることと、まだ発表されていないこと、Xの反響を整理します。",
+      "サミーが2026年11月26日、「スマスロ北斗の拳 激闘」の超ティザー映像を公開。導入日は公式YouTubeの概要欄で2027年3月予定とされ、同日には適合の速報も広がりました。公式で確認できることと、まだ発表されていないこと、Xの反響を整理します。",
     category: "petit-news",
     publishedAt: "2026-11-27",
     heroImage: "/images/articles/hokuto-gekito-teaser-sns-topic.webp",
