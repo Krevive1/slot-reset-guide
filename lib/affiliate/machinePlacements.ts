@@ -486,6 +486,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "valvrave-2": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["bookwalkerValvrave"],
+    relatedReadings: [
+      {
+        href: "/articles/valvrave-harakiri-drive-14000-sns-topic",
+        label: "革命機ヴァルヴレイヴで一撃14000枚？ ハラキリドライブの実戦動画がXで話題に",
+      },
+    ],
   },
   // Group A, phase 8.
   "toaru-majutsu-no-index": {

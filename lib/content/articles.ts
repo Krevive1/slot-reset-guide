@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "valvrave-harakiri-drive-14000-sns-topic",
+    title: "革命機ヴァルヴレイヴで一撃14000枚？ ハラキリドライブの実戦動画が45万表示、Xで話題に",
+    description:
+      "2026年12月6日夜、Xで「ヴァルヴレイヴのハラキリドライブで一撃14000枚が確定する瞬間」とする実戦動画が投稿され、約45万回表示されています。投稿の内容と、確認できていないことを、中立に整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-07",
+    heroImage: "/images/articles/valvrave-harakiri-drive-14000-sns-topic.webp",
+  },
+  {
     slug: "maruhan-takajo-isomaru-asaichi-crowd-sns-topic",
     title: "マルハン高城店のいそまるさん来店で朝イチ大混雑｜抽選は930名で締め切り、周辺の渋滞や駐車を巡る投稿がXで話題に",
     description:
