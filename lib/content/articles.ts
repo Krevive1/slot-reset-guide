@@ -338,6 +338,15 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/bancho-banzuke-news.webp",
   },
   {
+    slug: "bancho-banzuke-first-day-freeze-sns-topic",
+    title: "押忍！番長番付、導入初日からフリーズ報告が続々｜「日本最短ゲーム数」動画が63万表示",
+    description:
+      "2026年12月7日に導入された「押忍！番長番付」で、導入初日からフリーズの動画や報告がXに相次いで投稿されています。「日本最短ゲーム数」とうたう動画は約63万回表示。5,000ゲーム打った感想の投稿もあわせて、投稿で語られていることを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-08",
+    heroImage: "/images/articles/bancho-banzuke-first-day-freeze-sns-topic.webp",
+  },
+  {
     slug: "bancho-banzuke-cho-bancho-bonus-sns-topic",
     title: "押忍！番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも",
     description:

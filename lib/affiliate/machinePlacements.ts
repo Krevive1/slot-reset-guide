@@ -109,6 +109,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     relatedReadings: [
       {
+        href: "/articles/bancho-banzuke-first-day-freeze-sns-topic",
+        label: "番長番付、導入初日からフリーズ報告が続々｜「日本最短ゲーム数」動画が63万表示",
+      },
+      {
         href: "/articles/bancho-banzuke-cho-bancho-bonus-sns-topic",
         label: "番長番付『超番長ボーナス』が話題｜期待枚数約3500枚、スロー逆回転フリーズも",
       },

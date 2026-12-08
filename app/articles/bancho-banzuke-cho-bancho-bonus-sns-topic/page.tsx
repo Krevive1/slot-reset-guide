@@ -87,6 +87,15 @@ export default function BanchoBanzukeChoBanchoBonusSnsTopicPage() {
           </p>
         </div>
 
+        <div className="article-link-box">
+          <p>
+            <strong>続報：</strong>
+            <Link href="/articles/bancho-banzuke-first-day-freeze-sns-topic">
+              押忍！番長番付、導入初日からフリーズ報告が続々｜「日本最短ゲーム数」動画が63万表示
+            </Link>
+          </p>
+        </div>
+
         <p>
           12月7日導入予定の「押忍！番長番付」で、フリーズから始まる「超番長ボーナス」の動画が話題になっています。
           2026年11月28日の夜にスロット情報アカウントが投稿した約53秒の動画は、約65万回表示されています（11月30日確認時点）。
