@@ -15,12 +15,13 @@ import WanchankunComment from "@/components/machine/WanchankunComment";
 
 const slug = "hokuto-gekito-teaser-sns-topic";
 const title =
-  "スマスロ北斗の拳 激闘の導入日はいつ？2027年3月予定｜超ティザー・適合情報";
+  "スマスロ北斗の拳 激闘の導入日は2027年3月1日に決定｜発売発表・基本スペックに反響";
 const description =
-  "サミーが2026年11月26日、「スマスロ北斗の拳 激闘」の超ティザー映像を公開。導入日は公式YouTubeの概要欄で2027年3月予定とされ、同日には適合の速報も広がりました。公式で確認できることと、まだ発表されていないこと、Xの反響を整理します。";
+  "サミーが2026年12月7日、「スマスロ北斗の拳 激闘」の発売を正式発表。導入日は「2027年3月1日より全国のホール様にて導入開始予定」と公式ニュースリリースに明記されました。製品サイト・ティザームービーも公開され、業界メディアがベース・AT確率・出玉率などの基本情報を紹介しています。公式で確認できることと、媒体情報の違いを整理します。";
 const url = `${SITE_URL}/articles/${slug}`;
 const heroImage = `/images/articles/${slug}.webp`;
 const publishedAt = "2026-11-27";
+const updatedAt = "2026-12-08";
 
 export const metadata: Metadata = {
   title,
@@ -44,7 +45,11 @@ export const metadata: Metadata = {
 export default function HokutoGekitoTeaserSnsTopicPage() {
   const foodOffer = getActiveAffiliateOffer("amazonFoodDrink");
   const vodOffer = getActiveAffiliateOffer("abemaPremium");
-  const articleJsonLd = buildGenericArticleJsonLd({ headline: title, description, url });
+  const articleJsonLd = {
+    ...buildGenericArticleJsonLd({ headline: title, description, url }),
+    datePublished: publishedAt,
+    dateModified: updatedAt,
+  };
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: "トップ", url: SITE_URL },
     { name: title, url },
@@ -63,7 +68,7 @@ export default function HokutoGekitoTeaserSnsTopicPage() {
 
       <div className="article">
         <h1 className="page-title">{title}</h1>
-        <p className="updated-at">公開日：{publishedAt}</p>
+        <p className="updated-at">公開日：{publishedAt}　更新日：{updatedAt}</p>
 
         <div className="thumbnail">
           <Image unoptimized
@@ -85,11 +90,38 @@ export default function HokutoGekitoTeaserSnsTopicPage() {
           この記事では、公式で確認できることと、まだ発表されていないこと、Xの反響を分けて整理します。
         </p>
 
+        <h2 id="update-20261208">【12月8日追記】発売を正式発表、導入日は2027年3月1日に</h2>
+        <p>
+          2026年12月7日、サミーが公式サイトのニュースリリースで「スマスロ 北斗の拳 激闘」の発売を発表しました。
+          リリースには「当機種は2027年3月1日より全国のホール様にて導入開始予定です」と明記されており、
+          超ティザー公開時点の「2027年3月導入予定」という月単位の案内から、日付まで確定した形になります（地域により異なる場合があります）。
+          同日、製品サイトとティザームービーも公開されました。
+        </p>
+        <TweetEmbed
+          tweetUrl="https://x.com/sammy_corp/status/2129803089343606921"
+          authorName="サミー株式会社"
+        />
+        <p>
+          これを受けて、業界情報アカウント「パチンコ・パチスロ.com」が、製品サイトの記載をもとにした基本情報まとめを投稿し、52万回以上表示されています。
+          紹介されている内容は、ベースが約32.7G・中押し可能・純増4枚の差枚数管理AT機であること、
+          AT確率が1/358.1〜1/270.7・出玉率が97.9%〜113.0%とされていること、通常時のステージが4種類あること、
+          AT「激闘乱舞」で7勝すると上位AT「闘神乱舞」に移行すること、などです。
+          これらの数値は当サイトが製品サイトの記載を直接確認できていない項目を含むため、同アカウントの紹介内容として扱い、断定はしません。
+        </p>
+        <TweetEmbed
+          tweetUrl="https://x.com/pachicom777/status/2129821670517195244"
+          authorName="パチンコ・パチスロ.com"
+        />
+        <p className="section-note">
+          天井・設定差・朝一のリセット恩恵については、12月8日時点でも公式・業界媒体とも発表されていません。発表され次第、本記事を更新します。
+        </p>
+
         <h2>公式で確認できること</h2>
         <ul>
           <li>機種名は「スマスロ 北斗の拳 激闘」（サミー）です。</li>
           <li>2026年11月26日に、サミー公式Xと公式YouTube（サミーチャンネル）で超ティザー映像が公開されました。</li>
-          <li>公式YouTubeの概要欄では「2027年3月導入予定」とされています。導入時期は予定のため、変更される可能性があります。</li>
+          <li>2026年12月7日、サミー公式ニュースリリースで発売が発表され、「2027年3月1日より全国のホール様にて導入開始予定」と明記されました（地域により異なる場合があります）。</li>
+          <li>同日、製品サイトとティザームービーが公開されました。</li>
         </ul>
         <TweetEmbed
           tweetUrl="https://x.com/sammy_corp/status/2125847024344187112"
@@ -150,7 +182,7 @@ export default function HokutoGekitoTeaserSnsTopicPage() {
 
         <WanchankunComment>
           <span className="wanchankun-comment-para">
-            北斗の新しいスマスロが動き出したワン🐶 2027年3月導入予定とされているけれど、天井や朝一のリセット恩恵はまだ発表されていないよ。
+            北斗の新しいスマスロ、導入日が2027年3月1日に決まったワン🐶 ベースや出玉率は業界メディアの紹介という形だから、天井や朝一のリセット恩恵が発表されるまでは、まだ参考情報として見ておいてね。
             パチンコの「e 北斗の拳 激闘」とは別の機種だから、名前を見間違えないように気をつけてね。
           </span>
           <span className="wanchankun-comment-para">
@@ -199,6 +231,26 @@ export default function HokutoGekitoTeaserSnsTopicPage() {
           本記事は、以下の公式発表・Xポスト・紹介ページを参考に作成しました。埋め込みポストの内容は各投稿者・アカウント自身の発言であり、本記事の見解ではありません。
         </p>
         <ul>
+          <li>
+            <a href="https://www.sammy.co.jp/japanese/news/detail/?id=329" target="_blank" rel="noopener noreferrer nofollow">
+              サミー株式会社：新機種「スマスロ 北斗の拳 激闘」発売のお知らせ（公式ニュースリリース）
+            </a>
+          </li>
+          <li>
+            <a href="https://www.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_gekitoh/" target="_blank" rel="noopener noreferrer nofollow">
+              サミー株式会社：「スマスロ 北斗の拳 激闘」製品サイト
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/sammy_corp/status/2129803089343606921" target="_blank" rel="noopener noreferrer nofollow">
+              サミー株式会社：製品サイト＆ティザームービー公開（Xの投稿）
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/pachicom777/status/2129821670517195244" target="_blank" rel="noopener noreferrer nofollow">
+              パチンコ・パチスロ.com：製品情報から判明した点まとめ（Xの投稿）
+            </a>
+          </li>
           <li>
             <a href="https://www.youtube.com/watch?v=i1TjJHksC9w" target="_blank" rel="noopener noreferrer nofollow">
               サミーチャンネル：【公式】「スマスロ 北斗の拳 激闘」超ティザー映像（YouTube）
