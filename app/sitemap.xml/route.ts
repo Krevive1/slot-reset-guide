@@ -40,6 +40,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/monkey-turn-red-news", lastModified: "2026-11-17", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/basilisk-4-news", lastModified: "2026-08-22", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/new-slot-schedule-dec-jan", lastModified: "2026-11-20", changeFrequency: "weekly", priority: 0.5 },
+  { path: "/articles/hokuto-gekito-release-date-sns-topic", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/hokuto-gekito-teaser-sns-topic", lastModified: "2026-11-27", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/bancho-banzuke-first-day-freeze-sns-topic", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/bancho-banzuke-cho-bancho-bonus-sns-topic", lastModified: "2026-11-30", changeFrequency: "monthly", priority: 0.5 },

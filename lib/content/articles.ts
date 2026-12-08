@@ -374,13 +374,21 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/spiky-bites-teaser-sns-topic.webp",
   },
   {
-    slug: "hokuto-gekito-teaser-sns-topic",
-    title: "スマスロ北斗の拳 激闘の導入日は2027年3月1日に決定｜発売発表・基本スペックに反響",
+    slug: "hokuto-gekito-release-date-sns-topic",
+    title: "スマスロ北斗の拳 激闘、導入日は2027年3月1日に決定｜サミーが発売を正式発表、基本スペックにも反響",
     description:
-      "サミーが2026年12月7日、「スマスロ北斗の拳 激闘」の発売を正式発表。導入日は「2027年3月1日より全国のホール様にて導入開始予定」と公式ニュースリリースに明記されました。製品サイト・ティザームービーも公開され、業界メディアがベース・AT確率・出玉率などの基本情報を紹介しています。公式で確認できることと、媒体情報の違いを整理します。",
+      "サミーが2026年12月7日、「スマスロ北斗の拳 激闘」の発売を正式発表し、「2027年3月1日より全国のホール様にて導入開始予定」と明記しました。製品サイト・ティザームービーも公開され、業界メディアが紹介した基本情報が50万回以上表示されています。公式で確認できることと、まだ発表されていないことを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-08",
+    heroImage: "/images/articles/hokuto-gekito-release-date-sns-topic.webp",
+  },
+  {
+    slug: "hokuto-gekito-teaser-sns-topic",
+    title: "スマスロ北斗の拳 激闘の導入日はいつ？2027年3月予定｜超ティザー・適合情報",
+    description:
+      "サミーが2026年11月26日、「スマスロ北斗の拳 激闘」の超ティザー映像を公開。導入日は公式YouTubeの概要欄で2027年3月予定とされ、同日には適合の速報も広がりました。公式で確認できることと、まだ発表されていないこと、Xの反響を整理します。",
     category: "petit-news",
     publishedAt: "2026-11-27",
-    updatedAt: "2026-12-08",
     heroImage: "/images/articles/hokuto-gekito-teaser-sns-topic.webp",
   },
   {

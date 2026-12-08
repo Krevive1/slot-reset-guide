@@ -78,6 +78,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         label: "隣に音量MAXの男が座った話｜収支は負けたが謎の勝負には勝った",
       },
       {
+        href: "/articles/hokuto-gekito-release-date-sns-topic",
+        label: "スマスロ北斗の拳 激闘、導入日は2027年3月1日に決定｜発売を正式発表",
+      },
+      {
         href: "/articles/hokuto-gekito-teaser-sns-topic",
         label: "「スマスロ 北斗の拳 激闘」超ティザー映像公開｜2027年3月導入予定",
       },
