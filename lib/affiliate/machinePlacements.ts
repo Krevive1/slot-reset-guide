@@ -590,6 +590,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkOfferIds: ["bookwalkerSAO"],
     relatedReadings: [
       {
+        href: "/articles/sao2-death-gun-week-sns-topic",
+        label: "『デス・ガン撃破WEEK』開催中｜大都技研公式が毎日「撃破法則」を公開",
+      },
+      {
         href: "/articles/ryodai-2026-sns-topic",
         label: "「2026年の良台は？」がXで話題｜挙がった機種と賛否を整理",
       },

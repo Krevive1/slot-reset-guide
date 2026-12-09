@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "sao2-death-gun-week-sns-topic",
+    title: "スマスロSAO2『デス・ガン撃破WEEK』開催中｜大都技研公式が毎日「撃破法則」を公開",
+    description:
+      "大都技研の公式X（@DAITOGIKEN_JP・@Daito_SABO）が、2026年12月7日〜14日の期間限定で「デス・ガン撃破WEEK」を開催。スマスロ『ソードアート・オンラインⅡ』の撃破数と、AT中の出現パターンを毎日1つずつ公開しています。公式発表の内容を中立に整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-09",
+    heroImage: "/images/articles/sao2-death-gun-week-sns-topic.webp",
+  },
+  {
     slug: "valvrave-harakiri-drive-14000-sns-topic",
     title: "革命機ヴァルヴレイヴで一撃14000枚？ ハラキリドライブの実戦動画が45万表示、Xで話題に",
     description:
