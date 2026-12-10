@@ -618,6 +618,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable", "jinsScreen"],
     relatedReadings: [
       {
+        href: "/articles/sengoku-otome-5-reel-lock-analysis-sns-topic",
+        label: "スマスロ戦国乙女5の新解析が話題｜リールロック3段階濃厚演出・剣聖チャンスの終了条件など",
+      },
+      {
         href: "/articles/ryodai-2026-sns-topic",
         label: "「2026年の良台は？」がXで話題｜挙がった機種と賛否を整理",
       },

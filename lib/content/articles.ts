@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "sengoku-otome-5-reel-lock-analysis-sns-topic",
+    title: "スマスロ戦国乙女5の新解析が話題｜リールロック3段階濃厚演出・剣聖チャンスの終了条件などが判明",
+    description:
+      "解析サイト「ちょんぼりすた」の管理人が2026年12月9日、「スマスロ戦国乙女5」の新しい解析情報をXで紹介し、約20万回表示されています。通常時のリールロック3段階濃厚演出、前兆中のハルルナプレミア、剣聖チャンスの終了条件、出陣チャンスの「隠れ乙女」について、投稿と解析ページで確認できる範囲を整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-10",
+    heroImage: "/images/articles/sengoku-otome-5-reel-lock-analysis-sns-topic.webp",
+  },
+  {
     slug: "sao2-death-gun-week-sns-topic",
     title: "スマスロSAO2『デス・ガン撃破WEEK』開催中｜大都技研公式が毎日「撃破法則」を公開",
     description:
