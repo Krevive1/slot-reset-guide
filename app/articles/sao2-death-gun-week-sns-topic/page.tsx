@@ -21,6 +21,7 @@ const description =
 const url = `${SITE_URL}/articles/${slug}`;
 const heroImage = `/images/articles/${slug}.webp`;
 const publishedAt = "2026-12-09";
+const updatedAt = "2026-12-11";
 
 export const metadata: Metadata = {
   title,
@@ -63,7 +64,9 @@ export default function Sao2DeathGunWeekSnsTopicPage() {
 
       <div className="article">
         <h1 className="page-title">{title}</h1>
-        <p className="updated-at">公開日：{publishedAt}</p>
+        <p className="updated-at">
+          公開日：{publishedAt}（更新日：{updatedAt}）
+        </p>
 
         <div className="thumbnail">
           <Image
@@ -123,6 +126,16 @@ export default function Sao2DeathGunWeekSnsTopicPage() {
           この点を混同しないよう注意してください。企画は12月14日まで続く予定で、今後も法則が追加される可能性があります。
         </p>
 
+        <h2>【12月11日追記】上位AT突入時の設定差情報</h2>
+        <p>
+          「デス・ガン撃破WEEK」企画とは別に、解析サイト「ちょんぼりすた」が2026年12月11日更新分で、
+          上位CZ「デス・ガンバトル」に成功した後の上位AT開始時、「ウルティマナイトバトル」と「絶剣」のどちらに突入するかの振り分けに設定差があるという解析情報を公開しました。
+          設定1で約5.0%、設定6で約12.5%と、高設定ほど「絶剣」が選ばれやすいとされています。
+          この情報は「デス・ガン撃破WEEK」の日替わり法則とは別の、設定判別に関する解析情報で、
+          <Link href="/machines/sword-art-online-2">SAO2の機種ページ</Link>
+          にも反映しています。振り分け結果だけを理由に設定変更を断定しないようご注意ください。
+        </p>
+
         <h2>現時点で確認できていること・まだ確認できていないこと</h2>
         <div className="article-table-wrap">
           <table>
@@ -142,7 +155,7 @@ export default function Sao2DeathGunWeekSnsTopicPage() {
               <tr>
                 <td>まだ確認できていないこと</td>
                 <td>
-                  12月9日以降に追加で公開される法則の内容／企画終了後に確定した情報として機種ページへ反映すべき内容があるかどうか／これらの出現パターンが設定差を伴うものかどうか
+                  12月9日以降に追加で公開される法則の内容／企画終了後に確定した情報として機種ページへ反映すべき内容があるかどうか（上位AT突入時の振り分けの設定差は12月11日追記分で別途反映済み）
                 </td>
               </tr>
             </tbody>
@@ -223,6 +236,15 @@ export default function Sao2DeathGunWeekSnsTopicPage() {
               rel="noopener noreferrer nofollow"
             >
               サボ（大都技研公式）：12月8日分の撃破法則（Xの投稿）
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://chonborista.com/slot/daito-slot/256112/"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+            >
+              ちょんぼりすた：スマスロ ソードアート・オンライン2（SAO2）天井・設定判別（上位AT突入時の設定差情報、2026年12月11日更新分）
             </a>
           </li>
         </ul>

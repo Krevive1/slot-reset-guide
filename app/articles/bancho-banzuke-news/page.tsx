@@ -12,13 +12,13 @@ import { buildBreadcrumbJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/json
 import { getActiveAffiliateOffer } from "@/lib/affiliate/offers";
 import { SITE_URL } from "@/lib/site";
 
-const title = "スマスロ『押忍！番長番付』導入日はいつ？2026年12月7日予定｜ティザーPV・V図柄・最新情報";
+const title = "スマスロ『押忍！番長番付』の導入日は2026年12月7日｜ティザーPV・V図柄・最新情報";
 const description =
-  "大都技研の番長シリーズ最新作『押忍！番長番付』のティザーPVが公開されました。2026年12月7日導入予定、V図柄採用など、現時点で分かっていること・まだ分かっていないことを整理してまとめます。続報が入り次第、随時更新します。";
+  "大都技研の番長シリーズ最新作『押忍！番長番付』は2026年12月7日に導入されました。ティザーPV公開時のV図柄採用情報など、分かっていたこと・その後判明した情報を整理してまとめます。天井・リセット恩恵は機種ページで随時更新中です。";
 const url = `${SITE_URL}/articles/bancho-banzuke-news`;
 const heroImage = "/images/articles/bancho-banzuke-news.webp";
 const publishedAt = "2026-09-04";
-const updatedAt = "2026-12-03";
+const updatedAt = "2026-12-11";
 
 export const metadata: Metadata = {
   title,
@@ -110,9 +110,9 @@ export default function BanchoBanzukeNewsPage() {
           </a>
         </p>
 
-        <h2>導入時期はいつ？</h2>
+        <h2>導入日はいつ？</h2>
         <p>
-          導入時期は<strong>2026年12月7日予定</strong>です。複数の業界系情報サイトで同じ日付が報じられており、比較的信頼度の高い情報といえます。ただし、正式な公式発表による確定ではないため、変更の可能性はあります。
+          導入日は<strong>2026年12月7日</strong>です。ティザーPV公開時点では複数の業界情報サイトが同じ日付を報じており、実際に同日付で全国のホールに導入されました。
         </p>
         <div className="article-link-box">
           <p>
@@ -145,7 +145,7 @@ export default function BanchoBanzukeNewsPage() {
             <li>名称は「押忍！番長番付」で、大都技研から9月1日にティザーPVが公式に公開されている</li>
             <li>番長シリーズ最新作にあたる</li>
             <li>「番付」の名の通り、スポーツ競技・運動会モチーフのお祭り系演出（カーリング・サッカー等）</li>
-            <li>導入時期は2026年12月7日予定（複数の業界情報サイトが同日付で報道）</li>
+            <li>導入日は2026年12月7日（複数の業界情報サイトが同日付で報道し、実際に同日付で導入開始）</li>
             <li>筐体にV図柄が採用される見込み</li>
           </ul>
         </section>
@@ -181,9 +181,9 @@ export default function BanchoBanzukeNewsPage() {
 
         <h2>まとめ</h2>
         <p>
-          押忍！番長番付は、ティザーPVだけですでに大きな注目を集めている新台です。2026年12月7日の導入まで時間はありますが、V図柄採用やスポーツ・お祭りモチーフといった気になる要素はすでに出そろっています。
+          押忍！番長番付は、ティザーPVの時点からV図柄採用やスポーツ・お祭りモチーフで大きな注目を集めていた新台で、2026年12月7日に導入されました。
+          導入後の天井・リセット恩恵・初日の様子などは、下記の機種ページ・続報記事で随時紹介しています。
         </p>
-        <p>続報が入り次第、ワンチャンくんでも改めて紹介していきます。楽しみに待ちましょう。</p>
 
         <div className="product-box-grid product-box-grid--single">
             {foodOffer && (
