@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "twin-angel-2-yuri-kukan-stock-sns-topic",
+    title: "スマスロ快盗天使ツインエンジェル2、有利区間切れでストック消滅？ 実戦報告が話題",
+    description:
+      "2026年12月7日に導入された「スマスロ 快盗天使ツインエンジェル2」で、差枚が大きく伸びた後にエンディングとなり、通常時へ戻ったという実戦報告がXで話題です。業界メディアの記事は約27万回、実戦動画の投稿は約17万回表示。報告されている内容と、公式に確認できていないことを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-11",
+    heroImage: "/images/articles/twin-angel-2-yuri-kukan-stock-sns-topic.webp",
+  },
+  {
     slug: "sengoku-otome-5-reel-lock-analysis-sns-topic",
     title: "スマスロ戦国乙女5の新解析が話題｜リールロック3段階濃厚演出・剣聖チャンスの終了条件などが判明",
     description:
