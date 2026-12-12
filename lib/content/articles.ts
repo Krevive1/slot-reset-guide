@@ -401,6 +401,15 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/spiky-bites-teaser-sns-topic.webp",
   },
   {
+    slug: "maou-gakuin-futekigousha-kentei-sns-topic",
+    title: "「L魔王学院の不適合者ST」が検定通過｜スパイキーの新機種と判明、11月の「BITES」予想が的中？",
+    description:
+      "スパイキーの新機種「L魔王学院の不適合者ST」が2026年12月11日付で型式試験（検定）通過したと、業界専門誌『遊技日本』が報じました。11月27日の「BITES」特報でXユーザーが予想していた機種名と一致しており、SNSでは「東京喰種の上位版」との声も広がっています。公式で確認できることと、まだ確認できていない情報を分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-12",
+    heroImage: "/images/articles/maou-gakuin-futekigousha-kentei-sns-topic.webp",
+  },
+  {
     slug: "hokuto-gekito-release-date-sns-topic",
     title: "スマスロ北斗の拳 激闘、導入日は2027年3月1日に決定｜サミーが発売を正式発表、基本スペックにも反響",
     description:

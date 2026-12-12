@@ -188,6 +188,18 @@ export default function SpikyBitesTeaserSnsTopicPage() {
           </p>
         </div>
 
+        <div className="article-link-box">
+          <p>
+            <strong>続報：</strong>
+            <Link href="/articles/maou-gakuin-futekigousha-kentei-sns-topic">
+              「L魔王学院の不適合者ST」が検定通過｜スパイキーの新機種と判明、11月の「BITES」予想が的中？
+            </Link>
+          </p>
+          <p>
+            この記事で紹介した「魔王学院の不適合者のスマスロ化では」という予想と一致する機種名が、2026年12月11日付で検定通過したと報じられました。
+          </p>
+        </div>
+
         <h2>L東京喰種の関連ページ</h2>
         <p className="section-note">
           現在ホールで稼働しているL東京喰種の朝イチ情報や話題は、次のページにまとめています。
