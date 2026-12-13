@@ -57,6 +57,7 @@
   },
   "quitTiming": {
     "points": [
+      "【やめどきの目安】AT後は引き戻し32G＋前兆を消化し、111G＋前兆まで続行してやめ。初当たりボーナス後も111G＋前兆まで（なな徹の掲載内容・2026年12月13日確認）",
       "AT「究極魔戒RUSH」終了後は、引き戻し32Gを必ず消化します。成功すると特化ゾーンへ移行するとされています（1geki.jp）",
       "上位CZ「金色になれ！」敗北後は、引き戻し50Gを必ず消化します（1geki.jp・chonborista）",
       "初当りボーナス（SGB非獲得）後は、終了画面のボイスや通常1G目のアイテム転送で次回モードを確認してから判断します（chonborista・1geki.jp）"
@@ -124,6 +125,10 @@
     {
       "name": "nana-press",
       "url": "https://nana-press.com/kaiseki/machine/1251/39949/"
+    },
+    {
+      "name": "なな徹（やめどき）",
+      "url": "https://nana-press.com/kaiseki/machine/1251/39948/"
     }
   ]
 }
