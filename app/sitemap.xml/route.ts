@@ -31,6 +31,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/soundcore-liberty-4-hall-noise-column", lastModified: "2026-07-24", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/monkey-paramount-neighbor-column", lastModified: "2026-07-28", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/koukaku-tachikoma-7200-sns-topic", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.5 },
+  { path: "/articles/pachinko-data-koukai-kisei-news", lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/goul-enen-3700-column", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/valvrave-harakiri-drive-14000-sns-topic", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/twin-angel-2-yuri-kukan-stock-sns-topic", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.5 },

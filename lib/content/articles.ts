@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "pachinko-data-koukai-kisei-news",
+    title: "パチンコ・パチスロの出玉データ公開に新ルール｜広告宣伝ガイドライン第4版で何が変わる？",
+    description:
+      "ホール関係4団体が2026年12月11日に発出した「広告宣伝ガイドライン第4版」で、差枚数・スランプグラフなどの出玉データを店舗の建物外で公開することが禁止されました。法律改正ではなく業界団体の自主規制です。何が・いつから変わるのかを、初心者向けに中立に整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-14",
+    heroImage: "/images/articles/pachinko-data-koukai-kisei-news.webp",
+  },
+  {
     slug: "twin-angel-2-yuri-kukan-stock-sns-topic",
     title: "スマスロ快盗天使ツインエンジェル2、有利区間切れでストック消滅？ 実戦報告が話題",
     description:

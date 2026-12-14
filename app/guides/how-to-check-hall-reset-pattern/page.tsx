@@ -7,9 +7,9 @@ import ShareButtons from "@/components/site/ShareButtons";
 import { buildBreadcrumbJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/jsonld";
 import { SITE_URL } from "@/lib/site";
 
-const title = "その店はリセットしている？ホールの据え置き・リセット傾向を調べる5つの方法";
+const title = "全リセ店の調べ方｜ホールの据え置き・リセット傾向を見分ける5つの方法";
 const description =
-  "リセット恩恵がある機種を知るだけでなく、その店舗が実際にいつ・どの機種をリセットしているかを調べる5つの方法を初心者向けに解説します。";
+  "「このホールは全台リセットしている？」を調べる5つの方法を初心者向けに解説。リセット恩恵がある機種を知るだけでなく、その店舗が実際にいつ・どの機種をリセットしているかを見分けるポイントを整理しました。";
 const url = `${SITE_URL}/guides/how-to-check-hall-reset-pattern`;
 
 export const metadata: Metadata = {
