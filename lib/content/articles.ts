@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "onimusha-issen-teaser-sns-topic",
+    title: "スマスロ「鬼武者 一閃」予告映像公開｜新機軸「一閃システム」とは",
+    description:
+      "エンターライズが公式Xで新機種「スマートパチスロ 鬼武者 一閃」の予告映像を公開し、話題になっています。「新機軸“一閃システム”搭載」とだけ伝えられており、スペック・導入日は本稿執筆時点で未発表です。公式で分かったことを中心に整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-15",
+    heroImage: "/images/articles/onimusha-issen-teaser-sns-topic.webp",
+  },
+  {
     slug: "pachinko-data-koukai-kisei-news",
     title: "パチンコ・パチスロの出玉データ公開に新ルール｜広告宣伝ガイドライン第4版で何が変わる？",
     description:

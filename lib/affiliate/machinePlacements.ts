@@ -490,6 +490,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "shin-onimusha-3": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["amazonOnimusha"],
+    relatedReadings: [
+      {
+        href: "/articles/onimusha-issen-teaser-sns-topic",
+        label: "新シリーズ「スマスロ 鬼武者 一閃」予告映像公開｜新機軸「一閃システム」とは",
+      },
+    ],
   },
   "valvrave-2": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],

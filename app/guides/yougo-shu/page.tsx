@@ -233,6 +233,16 @@ export default function YougoShuArticlePage() {
           用語の意味を一通り押さえておくと、機種ごとのリセット恩恵や判別方法の解説がぐっと理解しやすくなります。
         </p>
 
+        <div className="article-link-box">
+          <p>特定の機種の天井ゲーム数を探している方は、こちらの機種ページもご覧ください。</p>
+          <ul>
+            <li><Link href="/machines/kaguya-sama-wa-kokurasetai">かぐや様は告らせたいの天井はこちら</Link></li>
+            <li><Link href="/machines/tokyo-ghoul">東京喰種（スマスロ東京グール）の天井はこちら</Link></li>
+            <li><Link href="/machines/sword-art-online-2">ソードアート・オンラインIIのCZ・天井はこちら</Link></li>
+            <li><Link href="/machines">その他の機種の天井・リセット恩恵を探す</Link></li>
+          </ul>
+        </div>
+
         {categories.map((category) => (
           <section className="article-category" key={category.title}>
             <h2>{category.title}</h2>
