@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "pidea-award-2026-sao2-sns-topic",
+    title: "PiDEA AWARD 2026 結果発表｜パチスロ部門はSAO2がゲーム性・出玉性能で二冠",
+    description:
+      "パチンコ・パチスロ情報サイトPiDEAの公式Xが、ファン1,128人の投票による「PiDEA AWARD 2026」の結果を発表し、話題になっています。パチスロ部門はスロット ソードアート・オンラインⅡがゲーム性・出玉性能の2部門で1位でした。投稿で確認できる結果を整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-15",
+    heroImage: "/images/articles/pidea-award-2026-sao2-sns-topic.webp",
+  },
+  {
     slug: "onimusha-issen-teaser-sns-topic",
     title: "スマスロ「鬼武者 一閃」予告映像公開｜新機軸「一閃システム」とは",
     description:

@@ -596,6 +596,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkOfferIds: ["bookwalkerSAO"],
     relatedReadings: [
       {
+        href: "/articles/pidea-award-2026-sao2-sns-topic",
+        label: "PiDEA AWARD 2026｜パチスロ部門はSAO2がゲーム性・出玉性能で二冠",
+      },
+      {
         href: "/articles/sao2-death-gun-week-sns-topic",
         label: "『デス・ガン撃破WEEK』開催中｜大都技研公式が毎日「撃破法則」を公開",
       },
