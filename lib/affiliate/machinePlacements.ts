@@ -650,6 +650,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "twin-angel-2": {
     relatedReadings: [
       {
+        href: "/articles/twin-angel-2-yome-freeze-sammy-answer-news",
+        label: "ツインエンジェル2の嫁フリーズ、発生契機をサミー公式が回答",
+      },
+      {
         href: "/articles/twin-angel-2-yuri-kukan-stock-sns-topic",
         label: "ツインエンジェル2、有利区間切れでストック消滅？ 実戦報告が話題",
       },

@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "twin-angel-2-yome-freeze-sammy-answer-news",
+    title: "ツインエンジェル2の嫁フリーズ、発生契機をサミー公式が回答｜MB中の白7揃いも抽選",
+    description:
+      "サミー公式の「開発ボイス」が2026年12月16日、スマスロ「快盗天使ツインエンジェル2」の嫁フリーズに関する質問への回答を公開しました。フリーズの発生契機は4つで、5号機と違い今作はMB中も白7揃いを抽選していると説明されています。公式ページの回答で確認できることを整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-16",
+    heroImage: "/images/articles/twin-angel-2-yome-freeze-sammy-answer-news.webp",
+  },
+  {
     slug: "pidea-award-2026-sao2-sns-topic",
     title: "PiDEA AWARD 2026 結果発表｜パチスロ部門はSAO2がゲーム性・出玉性能で二冠",
     description:
