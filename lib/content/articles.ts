@@ -77,6 +77,7 @@ export const articles: ArticleMeta[] = [
       "2026年12月7日に導入された「スマスロ 快盗天使ツインエンジェル2」で、差枚が大きく伸びた後にエンディングとなり、通常時へ戻ったという実戦報告がXで話題です。業界メディアの記事は約27万回、実戦動画の投稿は約17万回表示。報告されている内容と、公式に確認できていないことを整理します。",
     category: "petit-news",
     publishedAt: "2026-12-11",
+    updatedAt: "2026-12-17",
     heroImage: "/images/articles/twin-angel-2-yuri-kukan-stock-sns-topic.webp",
   },
   {

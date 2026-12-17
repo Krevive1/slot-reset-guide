@@ -21,6 +21,7 @@ const description =
 const url = `${SITE_URL}/articles/${slug}`;
 const heroImage = `/images/articles/${slug}.webp`;
 const publishedAt = "2026-12-11";
+const updatedAt = "2026-12-17";
 
 export const metadata: Metadata = {
   title,
@@ -63,7 +64,7 @@ export default function TwinAngel2YuriKukanStockSnsTopicPage() {
 
       <div className="article">
         <h1 className="page-title">{title}</h1>
-        <p className="updated-at">公開日：{publishedAt}</p>
+        <p className="updated-at">公開日：{publishedAt}（更新日：{updatedAt}）</p>
 
         <div className="thumbnail">
           <Image
@@ -130,8 +131,18 @@ export default function TwinAngel2YuriKukanStockSnsTopicPage() {
         <p>
           当サイトの
           <Link href="/machines/twin-angel-2">スマスロ快盗天使ツインエンジェル2の朝イチ・リセット恩恵まとめ</Link>
-          でも、有利区間のリセット契機は現時点で「調査中」としています。
+          でも、有利区間のリセット契機は公開当初「調査中」としていました。
           メーカーの公式情報や、複数の解析媒体で内容が整理された段階で、機種ページに反映します。
+        </p>
+
+        <h2>【12月17日追記】解析サイトがリセット契機を整理</h2>
+        <p>
+          ちょんぼりすたが2026年12月16日の更新で、有利区間のリセット契機について「差枚数+2400枚到達」「エンディングボーナス発生（BIGのみ）」「有利区間がプラス差枚かつ通常時に転落した際の一部」の3つを整理したと紹介しています。リセット時は通常時に戻るとされています。
+        </p>
+        <p className="section-note">
+          現時点でちょんぼりすた単独の掲載情報で、メーカーの公式確定ではありません。上の実戦報告にあった「差枚＋約1,500枚」「＋500枚前後」など報告ごとのばらつきとの関係は、当サイトでは確認できていません。詳しくは
+          <Link href="/machines/twin-angel-2">機種ページの有利区間・ツラヌキ恩恵欄</Link>
+          をご覧ください。
         </p>
 
         <WanchankunComment>
