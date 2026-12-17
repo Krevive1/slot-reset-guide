@@ -32,6 +32,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/monkey-paramount-neighbor-column", lastModified: "2026-07-28", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/koukaku-tachikoma-7200-sns-topic", lastModified: "2026-12-02", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/onimusha-issen-teaser-sns-topic", lastModified: "2026-12-15", changeFrequency: "monthly", priority: 0.5 },
+  { path: "/articles/vcr-story-hotaru-no-hikari-sax-sns-topic", lastModified: "2026-12-17", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/pidea-award-2026-sao2-sns-topic", lastModified: "2026-12-15", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/twin-angel-2-yome-freeze-sammy-answer-news", lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/pachinko-data-koukai-kisei-news", lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.5 },

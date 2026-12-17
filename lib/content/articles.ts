@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "vcr-story-hotaru-no-hikari-sax-sns-topic",
+    title: "閉店の「蛍の光」がサックス生演奏｜VCR STORYのゲーム内パチスロ店が話題",
+    description:
+      "配信イベント「VCR STORY」のゲーム内パチスロ店で、閉店時に「蛍の光」が電子サックスで生演奏される場面がXで話題になっています。実在のホールではなくゲーム内の出来事です。投稿で確認できる内容を整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-17",
+    heroImage: "/images/articles/vcr-story-hotaru-no-hikari-sax-sns-topic.webp",
+  },
+  {
     slug: "twin-angel-2-yome-freeze-sammy-answer-news",
     title: "ツインエンジェル2の嫁フリーズ、発生契機をサミー公式が回答｜MB中の白7揃いも抽選",
     description:
