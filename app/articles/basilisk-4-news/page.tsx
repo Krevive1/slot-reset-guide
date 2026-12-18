@@ -20,7 +20,7 @@ const description =
 const url = `${SITE_URL}/articles/basilisk-4-news`;
 const heroImage = "/images/articles/basilisk-4-news.webp";
 const publishedAt = "2026-08-22";
-const updatedAt = "2026-11-14";
+const updatedAt = "2026-12-18";
 
 export const metadata: Metadata = {
   title,
@@ -220,8 +220,14 @@ export default function Basilisk4NewsPage() {
         <p>
           過去作である
           <Link href="/machines/basilisk-kizuna-2-tenzen-black">バジリスク絆2 天膳 BLACK EDITION</Link>
-          や、SLOTバジリスク～甲賀忍法帖～IIIの仕様を新作へそのまま当てはめることはできません。バジリスクⅣについては、正式な解析情報が出そろい次第、改めて機種ページとして整理する予定です。
+          や、SLOTバジリスク～甲賀忍法帖～IIIの仕様を新作へそのまま当てはめることはできません。
         </p>
+
+        <h2>2026年12月18日追記：天井・設定変更時の情報が判明、機種ページを公開</h2>
+        <p>
+          導入3日前にあたる2026年12月18日、ちょんぼりすたが天井・設定変更時の挙動を含む大型更新を行い、パチ＆スロ必勝本も同内容の数値を掲載したことを確認しました（天井はBT間1,200G、設定変更時は800Gに短縮）。2媒体で数値が一致したため、
+          <Link href="/machines/basilisk-4">機種ページ「スマスロ バジリスク～甲賀忍法帖～Ⅳ」</Link>
+          を公開しました。天井・設定変更時の恩恵・やめどきなど詳しい情報は機種ページでご確認ください。</p>
 
         <WanchankunComment comment="バジリスクという台に、感情を激しく揺さぶられた人をこれまで数え切れないほど見てきました。真瞳術チャンスを渇望し、『頼む……！』と願いながら何度もレバーを叩いたあの日。強チェリーに喜び、巻物に期待し、争忍の刻で一喜一憂した記憶が蘇る人もいると思います。そんなバジリスクが『Ⅳ』として帰ってくるかもしれない。まだゲーム性すら分からない段階なのに、その名前を見るだけで少し胸が熱くなるワン🐶" />
 

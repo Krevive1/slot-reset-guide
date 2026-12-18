@@ -17,6 +17,14 @@ export type MachineAffiliatePlacement = {
 // Only explicitly listed slugs receive affiliate products or extra reading.
 // Array order is the display order on the machine page.
 export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacement> = {
+  "basilisk-4": {
+    relatedReadings: [
+      {
+        href: "/articles/basilisk-4-news",
+        label: "バジリスク4の導入日・PV・新ゲームフロー「胎動の刻」「死合」まとめ",
+      },
+    ],
+  },
   "monkey-turn-v": {
     gearFeaturedCount: 1,
     originalWorkFeaturedCount: 2,
