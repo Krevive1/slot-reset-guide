@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "maou-gakuin-pv-raise-sns-topic",
+    title: "「L魔王学院の不適合者」PV第1弾公開｜新システム『RAISE』搭載、2027年3月登場",
+    description:
+      "スパイキーの新機種「L魔王学院の不適合者」のプロモーションムービー第1弾が公開され、新システム『RAISE』の搭載と2027年3月の導入予定が判明しました。12月12日の検定通過記事の続報として、PVで確認できる範囲の情報と、まだ確認できていないことを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-19",
+    heroImage: "/images/articles/maou-gakuin-pv-raise-sns-topic.webp",
+  },
+  {
     slug: "vcr-story-hotaru-no-hikari-sax-sns-topic",
     title: "閉店の「蛍の光」がサックス生演奏｜VCR STORYのゲーム内パチスロ店が話題",
     description:

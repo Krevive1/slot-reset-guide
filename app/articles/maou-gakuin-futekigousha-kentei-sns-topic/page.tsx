@@ -161,6 +161,18 @@ export default function MaouGakuinFutekigoushaKenteiSnsTopicPage() {
           正式発表や解析情報が出そろい次第、続報としてお伝えします。
         </p>
 
+        <div className="article-link-box">
+          <p>
+            <strong>続報：</strong>
+            <Link href="/articles/maou-gakuin-pv-raise-sns-topic">
+              「L魔王学院の不適合者」PV第1弾公開｜新システム『RAISE』搭載、2027年3月登場
+            </Link>
+          </p>
+          <p>
+            2026年12月18日、スパイキーがプロモーションムービー第1弾を公開し、新システム「RAISE」の搭載と2027年3月の導入予定が判明しました。
+          </p>
+        </div>
+
         <WanchankunComment>
           <span className="wanchankun-comment-para">
             11月に話題になってた「魔王降臨」の正体、もしかしたらこれだったのかもしれないワン🐶 まだ公式の発表じゃないから、スパイキーさんからの続報を楽しみに待とうね。
