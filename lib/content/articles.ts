@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "basilisk-4-ichimaiyaku-settei-sa-sns-topic",
+    title: "バジリスク4「1枚役に特大設定差」投稿が30万表示超｜公開解析では全設定共通",
+    description:
+      "2026年12月19日、スマスロ バジリスク～甲賀忍法帖～Ⅳの「1枚役に特大設定差」とする投稿がXで30万回以上表示されました。一方、一撃とちょんぼりすたの公開解析では1枚役は全設定共通とされています。投稿の主張と公開解析を照合し、現時点で確認できることとできないことを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-19",
+    heroImage: "/images/articles/basilisk-4-ichimaiyaku-settei-sa-sns-topic.webp",
+  },
+  {
     slug: "maou-gakuin-pv-raise-sns-topic",
     title: "「L魔王学院の不適合者」PV第1弾公開｜新システム『RAISE』搭載、2027年3月登場",
     description:

@@ -23,6 +23,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/basilisk-4-news",
         label: "バジリスク4の導入日・PV・新ゲームフロー「胎動の刻」「死合」まとめ",
       },
+      {
+        href: "/articles/basilisk-4-ichimaiyaku-settei-sa-sns-topic",
+        label: "「1枚役に特大設定差」という投稿を公開解析と照合した記事",
+      },
     ],
   },
   "monkey-turn-v": {
