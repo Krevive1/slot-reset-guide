@@ -56,6 +56,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/tokyo-ghoul-bites-rareyaku-video-sns-topic", lastModified: "2026-11-29", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/spiky-bites-teaser-sns-topic", lastModified: "2026-11-28", changeFrequency: "monthly", priority: 0.5 },
   { path: "/articles/basilisk-4-ichimaiyaku-settei-sa-sns-topic", lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.5 },
+  { path: "/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic", lastModified: "2026-12-20", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/maou-gakuin-pv-raise-sns-topic", lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/maou-gakuin-futekigousha-kentei-sns-topic", lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/tokyo-ghoul-2nd-anniversary-panel-sns-topic", lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.5 },

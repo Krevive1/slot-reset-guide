@@ -56,6 +56,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
     originalWorkOfferIds: ["bookwalkerTokyoGhoul", "mangazenkanTokyoGhoul30", "rentaTokyoGhoul", "dmmBooksTokyoGhoul"],
     relatedReadings: [
       {
+        href: "/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic",
+        label: "有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開",
+      },
+      {
         href: "/articles/goul-enen-3700-column",
         label: "実践記録：「今日は行かないでおこう」と3回唱えた日に、東京喰種と炎炎で3700枚出た話",
       },

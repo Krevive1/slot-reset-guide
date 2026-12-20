@@ -59,6 +59,10 @@ export default function MonkeyTurnVGomaiYakuArticlePage() {
       <div className="article">
         <h1 className="page-title">{title}</h1>
 
+        <p className="article-link-box">
+          <strong>結論から言うと</strong>、5枚役の数え方は「成立するたびに自分で1回ずつ記録する」、計算方法は「総ゲーム数（通常時＋AT中の合計）÷5枚役の成立回数」で出現率の分母を求めます。詳しい手順は以下で解説します。
+        </p>
+
         <h2>5枚役とは何か</h2>
         <p>
           5枚役とは、スマスロモンキーターンVで成立する、払い出し5枚の小役のことです。中段リプ・リプ・ベルなど複数の停止形があり、

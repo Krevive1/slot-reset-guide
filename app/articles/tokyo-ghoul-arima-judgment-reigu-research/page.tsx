@@ -260,6 +260,7 @@ export default function TokyoGhoulArimaJudgmentReiguResearchPage() {
             で詳しく解説しています。原作を確認したい方は、上記のRentaでも読めます。
           </p>
           <ul>
+            <li><Link href="/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic">有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開</Link></li>
             <li><Link href="/articles/tokyo-ghoul-manga-reading-order">東京喰種の漫画はどこから読む？原作の読む順番</Link></li>
             <li><Link href="/machines/juoh">スマスロ獣王の機種ページ（10月5日導入・天井と設定変更時の恩恵）</Link></li>
             <li><Link href="/beginner">朝一リセットとは？初心者向け解説</Link></li>

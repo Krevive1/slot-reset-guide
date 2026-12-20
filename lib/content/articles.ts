@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "tokyo-ghoul-arima-judgment-setting-diff-sns-topic",
+    title: "スマスロ東京喰種、有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開",
+    description:
+      "解析サイト「ちょんぼりすた」が、スマスロ東京喰種の上位CZ『有馬貴将ジャッジメント』の成功期待度に設定差があるという新しい解析データを公開し、話題になっています。現時点で確認できている数値と、まだ分かっていないことを整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-20",
+    heroImage: "/images/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic.webp",
+  },
+  {
     slug: "basilisk-4-ichimaiyaku-settei-sa-sns-topic",
     title: "バジリスク4「1枚役に特大設定差」投稿が30万表示超｜公開解析では全設定共通",
     description:
