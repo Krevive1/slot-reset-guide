@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "basilisk-4-shonichi-data-sns-topic",
+    title: "スマスロ バジリスク4、導入初日の大量データが話題｜ある店舗の推定設定6情報と94店の天井狙い目試算",
+    description:
+      "2026年12月21日に導入された「スマスロ バジリスク～甲賀忍法帖～Ⅳ」の初日データがXで話題です。ある店舗の全53台が「推定設定6」だったという情報と、94店舗・725台を調べた狙い目の試算を、それぞれ別の話として整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-22",
+    heroImage: "/images/articles/basilisk-4-shonichi-data-sns-topic.webp",
+  },
+  {
     slug: "tokyo-ghoul-arima-judgment-setting-diff-sns-topic",
     title: "スマスロ東京喰種、有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開",
     description:

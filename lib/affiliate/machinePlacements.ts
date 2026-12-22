@@ -27,6 +27,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/basilisk-4-ichimaiyaku-settei-sa-sns-topic",
         label: "「1枚役に特大設定差」という投稿を公開解析と照合した記事",
       },
+      {
+        href: "/articles/basilisk-4-shonichi-data-sns-topic",
+        label: "導入初日の大量データが話題｜ある店舗の推定設定6情報と94店の天井狙い目試算",
+      },
     ],
   },
   "monkey-turn-v": {
