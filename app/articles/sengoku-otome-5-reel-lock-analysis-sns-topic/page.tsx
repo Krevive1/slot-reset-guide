@@ -15,7 +15,7 @@ import WanchankunComment from "@/components/machine/WanchankunComment";
 
 const slug = "sengoku-otome-5-reel-lock-analysis-sns-topic";
 const title =
-  "スマスロ戦国乙女5の新解析が話題｜リールロック3段階濃厚演出・剣聖チャンスの終了条件などが判明";
+  "スマスロ戦国乙女5の新解析まとめ｜ちょんぼりすた掲載のリールロック3段階・剣聖チャンス終了条件";
 const description =
   "解析サイト「ちょんぼりすた」の管理人が2026年12月9日、「スマスロ戦国乙女5」の新しい解析情報をXで紹介し、約20万回表示されています。通常時のリールロック3段階濃厚演出、前兆中のハルルナプレミア、剣聖チャンスの終了条件、出陣チャンスの「隠れ乙女」について、投稿と解析ページで確認できる範囲を整理します。";
 const url = `${SITE_URL}/articles/${slug}`;
