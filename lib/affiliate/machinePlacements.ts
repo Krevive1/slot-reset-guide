@@ -677,6 +677,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/twin-angel-2-yuri-kukan-stock-sns-topic",
         label: "ツインエンジェル2、有利区間切れでストック消滅？ 実戦報告が話題",
       },
+      {
+        href: "/articles/twin-angel-2-setting-analysis-update-sns-topic",
+        label: "ツインエンジェル2、設定判別解析を大幅更新｜小役・超MB・サミートロフィーなど判明",
+      },
     ],
   },
   "maho-akogarete": {

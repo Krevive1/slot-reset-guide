@@ -35,6 +35,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "twin-angel-2-setting-analysis-update-sns-topic",
+    title: "ツインエンジェル2、設定判別解析を大幅更新｜小役・超MB・サミートロフィーなど判明",
+    description:
+      "解析サイト「ちょんぼりすた」の管理人が2026年12月22〜23日、「スマスロ快盗天使ツインエンジェル2」の設定判別情報を大幅更新したとXで紹介し、1,000件超のいいねを集めています。小役確率・特殊ボーナス昇格率・サミートロフィーの出現率など、追加された項目を整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-23",
+    heroImage: "/images/articles/twin-angel-2-setting-analysis-update-sns-topic.webp",
+  },
+  {
     slug: "basilisk-4-shonichi-data-sns-topic",
     title: "スマスロ バジリスク4、導入初日の大量データが話題｜ある店舗の推定設定6情報と94店の天井狙い目試算",
     description:
