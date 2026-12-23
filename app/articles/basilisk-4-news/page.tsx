@@ -12,6 +12,9 @@ import StickyBottomBanner from "@/components/site/StickyBottomBanner";
 import { buildBreadcrumbJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/jsonld";
 import { getActiveAffiliateOffer } from "@/lib/affiliate/offers";
 import { SITE_URL } from "@/lib/site";
+import ReleasedNotice from "@/components/site/ReleasedNotice";
+
+export const revalidate = 3600;
 
 const title =
   "スマスロ バジリスク～甲賀忍法帖～Ⅳ 導入日はいつ？12月21日(予定)の情報も｜ユニバーサル新台ニュース";
@@ -65,6 +68,7 @@ export default function Basilisk4NewsPage() {
         <p className="updated-at">
           公開日：{publishedAt}　更新日：{updatedAt}
         </p>
+        <ReleasedNotice slug="basilisk-4-news" />
 
         <div className="thumbnail">
           <Image unoptimized

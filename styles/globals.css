@@ -1681,3 +1681,9 @@ footer {
     box-shadow: 0 8px 18px rgba(20, 30, 50, 0.16);
   }
 }
+
+.released-notice {
+  font-weight: 700;
+  border: 2px solid #2b5cad;
+  background: #eef4fd;
+}

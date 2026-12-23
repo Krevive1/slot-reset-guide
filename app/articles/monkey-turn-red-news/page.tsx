@@ -14,6 +14,9 @@ import ArticleRelatedLinks from "@/components/site/ArticleRelatedLinks";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/jsonld";
 import { getActiveAffiliateOffer } from "@/lib/affiliate/offers";
 import { SITE_URL } from "@/lib/site";
+import ReleasedNotice from "@/components/site/ReleasedNotice";
+
+export const revalidate = 3600;
 
 const title =
   "モンキーターンRED 導入日はいつ？2027年1月12日予定｜AT確率・機械割・最新情報（山佐ネクスト）";
@@ -78,6 +81,7 @@ export default function MonkeyTurnRedNewsPage() {
         <p className="updated-at">
           公開日：{publishedAt}　更新日：{updatedAt}
         </p>
+        <ReleasedNotice slug="monkey-turn-red-news" />
 
         <div className="thumbnail">
           <Image unoptimized

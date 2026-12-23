@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getPublishedMachines, getComingSoonMachines } from "@/lib/content/machines";
 import { selectHomeMachines } from "@/lib/content/popularity";
-import { getArticlesByCategory, ARTICLE_CATEGORY_INFO } from "@/lib/content/articles";
+import { getArticlesByCategory, isReleased, ARTICLE_CATEGORY_INFO } from "@/lib/content/articles";
 import MachineCard from "@/components/machine/MachineCard";
 import ArticleCardGrid from "@/components/site/ArticleCardGrid";
 import ArticleList from "@/components/site/ArticleList";
@@ -14,6 +14,9 @@ import { SITE_URL } from "@/lib/site";
 const PETIT_NEWS_HOME_LIMIT = 7;
 const NEW_MACHINE_NEWS_HOME_LIMIT = 4;
 const COLUMN_HOME_LIMIT = 4;
+
+// 導入日を過ぎた新台NEWSを外すため、定期的に再生成する。
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "ワンチャンくん｜パチスロ朝一リセットまとめサイト",
@@ -33,7 +36,8 @@ export default async function HomePage() {
   ).sort(([dateA], [dateB]) => dateA.localeCompare(dateB));
   const homeSelection = selectHomeMachines(allMachines, 12);
   const petitNewsArticles = getArticlesByCategory("petit-news");
-  const newMachineNewsArticles = getArticlesByCategory("new-machine-news");
+  const allNewMachineNews = getArticlesByCategory("new-machine-news");
+  const newMachineNewsArticles = allNewMachineNews.filter((article) => !isReleased(article));
   const columnArticles = getArticlesByCategory("column");
 
   return (
@@ -58,7 +62,7 @@ export default async function HomePage() {
           検定通過・公式特報など、今後登場が期待される注目機種の最新情報をまとめています。
         </p>
         <ArticleCardGrid articles={newMachineNewsArticles.slice(0, NEW_MACHINE_NEWS_HOME_LIMIT)} wide />
-        {newMachineNewsArticles.length > NEW_MACHINE_NEWS_HOME_LIMIT && (
+        {allNewMachineNews.length > newMachineNewsArticles.slice(0, NEW_MACHINE_NEWS_HOME_LIMIT).length && (
           <p>
             <Link href={ARTICLE_CATEGORY_INFO["new-machine-news"].path}>注目の新台NEWS一覧を見る →</Link>
           </p>

@@ -8,7 +8,18 @@ export type ArticleMeta = {
   publishedAt: string;
   updatedAt?: string;
   heroImage: string;
+  // 新台NEWS用。導入日を過ぎるとトップの「注目の新台NEWS」から自動で外れる。
+  releaseDate?: string;
+  // 導入後、記事冒頭の案内からリンクする機種ページ。
+  releasedMachineSlug?: string;
 };
+
+// 日本時間で導入日当日以降なら導入済み。
+export function isReleased(article: Pick<ArticleMeta, "releaseDate">): boolean {
+  if (!article.releaseDate) return false;
+  const todayJst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  return todayJst >= article.releaseDate;
+}
 
 export const ARTICLE_CATEGORY_INFO: Record<
   ArticleCategory,
@@ -437,6 +448,8 @@ export const articles: ArticleMeta[] = [
   },
   {
     slug: "bancho-banzuke-news",
+    releaseDate: "2026-12-07",
+    releasedMachineSlug: "banchou-banzuke",
     title: "スマスロ『押忍！番長番付』の導入日は2026年12月7日｜ティザーPV・V図柄・最新情報",
     description:
       "大都技研の番長シリーズ最新作『押忍！番長番付』は2026年12月7日に導入されました。ティザーPV公開時のV図柄採用情報など、分かっていたこと・その後判明した情報を整理してまとめます。天井・リセット恩恵は機種ページで随時更新中です。",
@@ -574,6 +587,7 @@ export const articles: ArticleMeta[] = [
   },
   {
     slug: "monkey-turn-red-news",
+    releaseDate: "2027-01-12",
     title: "モンキーターンRED 導入日はいつ？2027年1月12日予定｜AT確率・機械割・ゲームフロー｜山佐ネクスト新台ニュース",
     description:
       "スマスロ「モンキーターンRED」の導入日（2027年1月12日予定、媒体で表記差あり）・AT確率・機械割・純増・ゲームフローを早見表で整理。天井・朝イチは調査中です。",
@@ -584,6 +598,8 @@ export const articles: ArticleMeta[] = [
   },
   {
     slug: "basilisk-4-news",
+    releaseDate: "2026-12-21",
+    releasedMachineSlug: "basilisk-4",
     title:
       "スマスロ バジリスク～甲賀忍法帖～Ⅳ 導入日はいつ？12月21日(予定)の情報も｜ユニバーサル新台ニュース",
     description:

@@ -11,6 +11,9 @@ import StickyBottomBanner from "@/components/site/StickyBottomBanner";
 import { buildBreadcrumbJsonLd, buildGenericArticleJsonLd } from "@/lib/seo/jsonld";
 import { getActiveAffiliateOffer } from "@/lib/affiliate/offers";
 import { SITE_URL } from "@/lib/site";
+import ReleasedNotice from "@/components/site/ReleasedNotice";
+
+export const revalidate = 3600;
 
 const title = "スマスロ『押忍！番長番付』の導入日は2026年12月7日｜ティザーPV・V図柄・最新情報";
 const description =
@@ -63,6 +66,7 @@ export default function BanchoBanzukeNewsPage() {
         <p className="updated-at">
           公開日：{publishedAt}　更新日：{updatedAt}
         </p>
+        <ReleasedNotice slug="bancho-banzuke-news" />
 
         <div className="thumbnail">
           <Image unoptimized
