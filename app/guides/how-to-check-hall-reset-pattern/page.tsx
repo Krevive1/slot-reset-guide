@@ -42,6 +42,10 @@ export default function HallResetPatternArticlePage() {
       <div className="article">
         <h1 className="page-title">{title}</h1>
 
+        <p>
+          全リセ店を調べるには、①常連客との情報交換、②爆サイの店舗スレッド、③X（旧Twitter）での店舗名・機種名検索、④自分で朝一の挙動を記録する、⑤公開データと前日の最終ゲーム数の照合という5つの方法を組み合わせるのが有効です。1日だけで判断せず、複数日の傾向を見ることがポイントです。
+        </p>
+
         <h2>導入</h2>
         <p>
           店舗ごとのリセット傾向を調べるとき、「その店はリセット店か、据え置き店か」と二択で考えてしまいがちです。
