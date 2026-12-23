@@ -2,7 +2,7 @@
   "slug": "garo-yami-wo-terasu-mono",
   "name": "L牙狼 闇を照らす者",
   "status": "published",
-  "updatedAt": "2026-11-12T14:00:00+09:00",
+  "updatedAt": "2026-12-24T02:00:00+09:00",
   "publishedAt": "2026-11-12T14:00:00+09:00",
   "heroImage": "/images/machines/garo-yami-wo-terasu-mono.webp",
   "asaichiCheck": "天井は、滞在している通常モードによって変わり、浅い天国111G+αから深い通常A999G+αまで7段階あります。設定変更時は、天井が最大777G+αに短縮されます（chonborista・1geki.jpで一致）。設定変更時の滞在モードは通常B以上と推察されています（1geki.jp）。モードは設定変更時に再抽選され、液晶のゲーム数は0Gに戻ります。電源OFF→ON時は、天井・モード・内部状態とも引き継がれるとされています（chonborista）。朝一の時点でリセットかどうかを見分ける確立した判別方法は、2026年11月12日時点で確認できていません。",
@@ -63,7 +63,17 @@
       "初当りボーナス（SGB非獲得）後は、終了画面のボイスや通常1G目のアイテム転送で次回モードを確認してから判断します（chonborista・1geki.jp）"
     ]
   },
-  "referenceVideos": [],
+  "referenceVideos": [
+    {
+      "youtubeVideoId": "3iGHcs5RkPE",
+      "channelName": "社不燦々【朝イチニキ】",
+      "channelUrl": "https://www.youtube.com/@syafu_sansan",
+      "title": "1週間牙狼の朝イチリセット生活したら果たして収支はどうなる？【スマスロ 牙狼 闇を照らす者】",
+      "summary": "社不燦々【朝イチニキ】様による、朝イチのリセット台を1週間打ち、収支がどうなるかを検証した実戦動画です(2026年12月公開)。",
+      "originalAnalysis": "1週間の朝イチ実戦の記録です。朝イチの流れや荒さの雰囲気をつかむ参考になりますが、試行回数が限られるため、リセット恩恵の数値や期待収支を示すものではありません。解析情報とは分けてご覧ください。",
+      "publishedAt": "2026-12-03"
+    }
+  ],
   "practiceRecords": [],
   "relatedMachines": [],
   "faq": [

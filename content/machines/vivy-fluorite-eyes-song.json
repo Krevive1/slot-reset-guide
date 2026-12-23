@@ -2,7 +2,7 @@
   "slug": "vivy-fluorite-eyes-song",
   "name": "スロット Vivy -Fluorite Eye's Song-",
   "status": "published",
-  "updatedAt": "2026-11-12T10:00:00+09:00",
+  "updatedAt": "2026-12-24T02:00:00+09:00",
   "publishedAt": "2026-11-12T10:00:00+09:00",
   "heroImage": "/images/machines/vivy-fluorite-eyes-song.webp",
   "asaichiCheck": "天井は、AT間800G+αです。設定変更時は500G+αに短縮されます（ちょんぼりすた・DMMぱちタウン・パチセブンで一致）。有利区間・内部状態も設定変更時にリセットされるとされています（ちょんぼりすた）。ただし、設定変更時のステージや電源OFF→ON時の挙動、朝一の具体的な狙い目・金額期待値は、2026年11月12日時点で確認できた範囲ではいずれの媒体も調査中としています。朝一は、天井までの残りゲーム数を確認しつつ、リセット判別自体はまだ材料が乏しい点に注意してください。",
@@ -63,7 +63,17 @@
       "AT終了後は設定1の数値で約40%が天国へ移行するとされ、1周期目の規定ポイントは最大222ptとされています（ちょんぼりすた）"
     ]
   },
-  "referenceVideos": [],
+  "referenceVideos": [
+    {
+      "youtubeVideoId": "Y6IlT2QVJx4",
+      "channelName": "社不燦々【朝イチニキ】",
+      "channelUrl": "https://www.youtube.com/@syafu_sansan",
+      "title": "1週間Vivyの朝イチリセット生活したら果たして収支はどうなる？【スマスロ Vivy -Fluorite Eye’s Song-】",
+      "summary": "社不燦々【朝イチニキ】様による、朝イチのリセット台を1週間打ち、収支がどうなるかを検証した実戦動画です(2026年11月公開)。",
+      "originalAnalysis": "1週間の朝イチ実戦の記録です。朝イチの流れや荒さの雰囲気をつかむ参考になりますが、試行回数が限られるため、リセット恩恵の数値や期待収支を示すものではありません。解析情報とは分けてご覧ください。",
+      "publishedAt": "2026-11-23"
+    }
+  ],
   "practiceRecords": [],
   "relatedMachines": [],
   "faq": [
