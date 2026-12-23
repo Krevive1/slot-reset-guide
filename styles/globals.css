@@ -576,19 +576,32 @@ section h2,
 
 .machines-browser-search {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 8px;
   margin: 16px 0;
-  max-width: 420px;
+  max-width: 560px;
+  padding: 14px;
+  border: 2px solid #2b5cad;
+  border-radius: 14px;
+  background: #eef4fd;
+}
+
+.machines-browser-search label {
+  font-weight: 700;
+  font-size: 17px;
+  color: #1f4788;
 }
 
 .machines-browser-search input[type="search"] {
-  flex: 1;
-  min-width: 0;
-  padding: 8px 12px;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 50px;
+  padding: 10px 18px;
   border-radius: 999px;
-  border: 1px solid #d8dee8;
-  font-size: 14px;
+  border: 2px solid #2b5cad;
+  background: #fff;
+  /* 16px未満だとiOSが入力時に画面を拡大する */
+  font-size: 16px;
 }
 
 .load-more-row {
@@ -1208,6 +1221,53 @@ footer {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
   overflow: hidden;
+}
+
+/* 機種一覧ページ用の小型カード */
+.cards.cards--compact {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cards--compact .machine-card {
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.cards--compact .thumbnail {
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.cards--compact .thumbnail-placeholder {
+  font-size: 11px;
+  padding: 4px;
+}
+
+.cards--compact .machine-card h3 {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.cards--compact .machine-card .section-note {
+  display: none;
+}
+
+.cards--compact .new-badge,
+.cards--compact .hot-badge,
+.cards--compact .video-badge {
+  font-size: 10px;
+  margin-top: 0;
+  padding: 0 4px;
+}
+
+@media (max-width: 720px) {
+  .cards.cards--compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
 }
 
 .hot-badge {

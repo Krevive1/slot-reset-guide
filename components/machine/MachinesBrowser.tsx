@@ -33,15 +33,13 @@ export default function MachinesBrowser({ machines }: { machines: Machine[] }) {
   return (
     <div>
       <form role="search" onSubmit={(e) => e.preventDefault()} className="machines-browser-search">
-        <label htmlFor="machines-browser-q" className="sr-only">
-          機種名・シリーズ名・メーカー名で検索
-        </label>
+        <label htmlFor="machines-browser-q">🔍 機種を検索</label>
         <input
           id="machines-browser-q"
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="機種名・シリーズ名・メーカー名で検索"
+          placeholder="機種名・シリーズ・メーカー名"
           autoComplete="off"
         />
       </form>
@@ -53,7 +51,7 @@ export default function MachinesBrowser({ machines }: { machines: Machine[] }) {
       {matchedCount === 0 ? (
         <p>該当する機種が見つかりませんでした。別のキーワードでお試しください。</p>
       ) : (
-        <div className="cards">
+        <div className="cards cards--compact">
           {machines.map((machine) => {
             const isVisible = matchedSlugs ? matchedSlugs.has(machine.slug) : true;
             return (
