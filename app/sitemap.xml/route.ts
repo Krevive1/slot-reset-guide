@@ -59,6 +59,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic", lastModified: "2026-12-20", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/maou-gakuin-pv-raise-sns-topic", lastModified: "2026-12-19", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/basilisk-4-shonichi-data-sns-topic", lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.5 },
+  { path: "/articles/slot-cabinet-gta5-amusement-sns-topic", lastModified: "2026-12-24", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/twin-angel-2-setting-analysis-update-sns-topic", lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/maou-gakuin-futekigousha-kentei-sns-topic", lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/tokyo-ghoul-2nd-anniversary-panel-sns-topic", lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.5 },

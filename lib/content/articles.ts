@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "slot-cabinet-gta5-amusement-sns-topic",
+    title: "スロット風筐体でGTA5が動作？ SNSで話題に｜アミューズメント用との指摘も",
+    description:
+      "「パチスロ機にWindowsを入れてGTA5を操作できるようにした」と紹介するXの投稿が2026年12月23日に公開され、約17.4万回表示されています。返信では「アミューズメント向けの筐体では」という指摘も。投稿で言われていることと、確認できたことを分けて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-24",
+    heroImage: "/images/articles/slot-cabinet-gta5-amusement-sns-topic.webp",
+  },
+  {
     slug: "twin-angel-2-setting-analysis-update-sns-topic",
     title: "ツインエンジェル2、設定判別解析を大幅更新｜小役・超MB・サミートロフィーなど判明",
     description:
