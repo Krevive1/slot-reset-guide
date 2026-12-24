@@ -20,7 +20,7 @@ const description =
   "「パチスロ機にWindowsを入れてGTA5を操作できるようにした」と紹介するXの投稿が2026年12月23日に公開され、約17.4万回表示されています。返信では「アミューズメント向けの筐体では」という指摘も。投稿で言われていることと、確認できたことを分けて整理します。";
 const url = `${SITE_URL}/articles/${slug}`;
 const heroImage = `/images/articles/${slug}.webp`;
-const publishedAt = "2026-12-24";
+const publishedAt = "2026-12-25";
 
 export const metadata: Metadata = {
   title,
