@@ -17,13 +17,13 @@ import ReleasedNotice from "@/components/site/ReleasedNotice";
 export const revalidate = 3600;
 
 const title =
-  "スマスロ バジリスク～甲賀忍法帖～Ⅳ 導入日はいつ？12月21日(予定)の情報も｜ユニバーサル新台ニュース";
+  "スマスロ バジリスク～甲賀忍法帖～Ⅳ 導入日は2026年12月21日｜ユニバーサル新台ニュース";
 const description =
-  "ユニバーサルエンターテインメントが2026年9月7日に正式発表した「スマスロ バジリスク～甲賀忍法帖～Ⅳ」。公式の導入予定は2026年12月、解析媒体（なな徹・DMMぱちタウン）は12月21日（月）予定と掲載。新ゲームフロー「胎動の刻」「死合」など判明分と、まだ未確定な天井・リセット恩恵をまとめます。";
+  "ユニバーサルエンターテインメントが2026年9月7日に正式発表した「スマスロ バジリスク～甲賀忍法帖～Ⅳ」は、2026年12月21日に導入されました。新ゲームフロー「胎動の刻」「死合」などの概要と、天井・リセット恩恵の最新情報は機種ページでまとめています。";
 const url = `${SITE_URL}/articles/basilisk-4-news`;
 const heroImage = "/images/articles/basilisk-4-news.webp";
 const publishedAt = "2026-08-22";
-const updatedAt = "2026-12-18";
+const updatedAt = "2026-12-25";
 
 export const metadata: Metadata = {
   title,
