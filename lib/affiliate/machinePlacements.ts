@@ -465,6 +465,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "kabaneri-kaimon-kessen": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["bookwalkerKabaneri"],
+    relatedReadings: [
+      {
+        href: "/articles/pachislot-taisho-2026-kabaneri-sns-topic",
+        label: "「キングオブパチンコ・パチスロ大賞2026」でパチスロ部門1位を獲得した話題の記事",
+      },
+    ],
   },
   "kabaneri-koutetsujou": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],

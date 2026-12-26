@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "pachislot-taisho-2026-kabaneri-sns-topic",
+    title: "キングオブパチンコ・パチスロ大賞2026結果発表｜カバネリ 海門決戦がパチスロ部門1位",
+    description:
+      "パチマガスロマガMobile公式Xが2026年12月25日、ファン投票「キングオブパチンコ・パチスロ大賞2026」の結果を発表しました。パチスロ部門1位は「スマスロ甲鉄城のカバネリ 海門（うなと）決戦」。PiDEA AWARDやP-WORLDアワードとの違いも含めて整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-26",
+    heroImage: "/images/articles/pachislot-taisho-2026-kabaneri-sns-topic.webp",
+  },
+  {
     slug: "slot-cabinet-gta5-amusement-sns-topic",
     title: "スロット風筐体でGTA5が動作？ SNSで話題に｜アミューズメント用との指摘も",
     description:
