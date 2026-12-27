@@ -17,6 +17,14 @@ export type MachineAffiliatePlacement = {
 // Only explicitly listed slugs receive affiliate products or extra reading.
 // Array order is the display order on the machine page.
 export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacement> = {
+  "garo-yami-wo-terasu-mono": {
+    relatedReadings: [
+      {
+        href: "/articles/garo-freeze-isomaru-sns-topic",
+        label: "フリーズの話をした直後にフリーズ発生｜いそまる氏の実戦映像が話題",
+      },
+    ],
+  },
   "basilisk-4": {
     relatedReadings: [
       {

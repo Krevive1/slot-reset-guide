@@ -55,6 +55,15 @@ export const articles: ArticleMeta[] = [
     heroImage: "/images/articles/pachislot-taisho-2026-kabaneri-sns-topic.webp",
   },
   {
+    slug: "garo-freeze-isomaru-sns-topic",
+    title: "スマスロ『牙狼』でフリーズの話をした直後にフリーズ発生｜いそまる氏の実戦映像が話題",
+    description:
+      "ホールで「牙狼のフリーズの契機って何だろう」と話していた直後、話していた本人の台でフリーズが発生する映像がXで話題になっています。人気実戦者・いそまる氏の様子を撮影した投稿で確認できる内容を整理しました。",
+    category: "petit-news",
+    publishedAt: "2026-12-27",
+    heroImage: "/images/articles/garo-freeze-isomaru-sns-topic.webp",
+  },
+  {
     slug: "slot-cabinet-gta5-amusement-sns-topic",
     title: "スロット風筐体でGTA5が動作？ SNSで話題に｜アミューズメント用との指摘も",
     description:
