@@ -17,6 +17,14 @@ export type MachineAffiliatePlacement = {
 // Only explicitly listed slugs receive affiliate products or extra reading.
 // Array order is the display order on the machine page.
 export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacement> = {
+  "raiza-no-atelier": {
+    relatedReadings: [
+      {
+        href: "/articles/new-slot-schedule-dec-jan",
+        label: "12月・1月導入のスロット新台スケジュール一覧（1/12導入4機種）",
+      },
+    ],
+  },
   "garo-yami-wo-terasu-mono": {
     relatedReadings: [
       {

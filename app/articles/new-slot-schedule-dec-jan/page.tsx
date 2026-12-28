@@ -218,7 +218,9 @@ export default function NewSlotScheduleDecJanPage() {
             <strong>L ガールズ＆パンツァー</strong>：機械割は97.9％〜114.9％と掲載されています。
           </li>
           <li>
-            <strong>パチスロ ライザのアトリエ 常闇の女王と秘密の隠れ家</strong>：機械割などのスペックは、この時点では確認できていません。
+            <strong>パチスロ ライザのアトリエ 常闇の女王と秘密の隠れ家</strong>：機械割98.3％〜112.1％、天井・設定変更時の恩恵を
+            <Link href="/machines/raiza-no-atelier">機種ページ</Link>
+            にまとめました。
           </li>
         </ul>
         <p>
