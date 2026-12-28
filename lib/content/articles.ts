@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "hidan-no-aria-donyu-kokuchi-sns-topic",
+    title: "スマスロ緋弾のアリア～緋緋神降臨～は2027年1月12日から順次導入｜藤商事が公式告知",
+    description:
+      "藤商事の開発ブログ「開発室の独り言」が2026年12月28日、「スマスロ緋弾のアリア～緋緋神降臨～」は2027年1月12日から順次導入されると改めて告知しました。告知で分かることと、まだ分からないことを整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-28",
+    heroImage: "/images/articles/hidan-no-aria-donyu-kokuchi-sns-topic.webp",
+  },
+  {
     slug: "pachislot-taisho-2026-kabaneri-sns-topic",
     title: "キングオブパチンコ・パチスロ大賞2026結果発表｜カバネリ 海門決戦がパチスロ部門1位",
     description:
