@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "koihime2-comiket109-tenji-sns-topic",
+    title: "スマスロ戦国†恋姫2がコミケ109で最速展示｜藤商事が公式告知",
+    description:
+      "藤商事がコミックマーケット109の企業ブースNo.1122で「スマスロ 戦国†恋姫2」を最速展示すると公式Xで告知しました。展示のみで試打は不可、18歳以上が対象です。会期とブースの内容を整理します。",
+    category: "petit-news",
+    publishedAt: "2026-12-30",
+    heroImage: "/images/articles/koihime2-comiket109-tenji-sns-topic.webp",
+  },
+  {
     slug: "hidan-no-aria-donyu-kokuchi-sns-topic",
     title: "スマスロ緋弾のアリア～緋緋神降臨～は2027年1月12日から順次導入｜藤商事が公式告知",
     description:
