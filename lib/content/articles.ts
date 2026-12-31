@@ -110,9 +110,9 @@ export const articles: ArticleMeta[] = [
   },
   {
     slug: "tokyo-ghoul-arima-judgment-setting-diff-sns-topic",
-    title: "スマスロ東京喰種、有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開",
+    title: "スマスロ東京喰種｜有馬貴将ジャッジメントの突破率・成功期待度に設定差",
     description:
-      "解析サイト「ちょんぼりすた」が、スマスロ東京喰種の上位CZ『有馬貴将ジャッジメント』の成功期待度に設定差があるという新しい解析データを公開し、話題になっています。現時点で確認できている数値と、まだ分かっていないことを整理しました。",
+      "スマスロ東京喰種の上位CZ『有馬貴将ジャッジメント』は、最終ゲームの成立役別突破率と成功期待度（設定1で61.2%、設定6で71.9%）に設定差があります。ちょんぼりすた・なな徹・一撃の3媒体で数値が一致しており、現時点で確認できていることを整理しました。",
     category: "petit-news",
     publishedAt: "2026-12-20",
     heroImage: "/images/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic.webp",

@@ -13,9 +13,9 @@ import { getActiveAffiliateOffer } from "@/lib/affiliate/offers";
 import { SITE_URL } from "@/lib/site";
 import WanchankunComment from "@/components/machine/WanchankunComment";
 
-const title = "スマスロ東京喰種、有馬貴将ジャッジメントの成功期待度に設定差｜解析サイトが新データを公開";
+const title = "スマスロ東京喰種｜有馬貴将ジャッジメントの突破率・成功期待度に設定差";
 const description =
-  "解析サイト「ちょんぼりすた」が、スマスロ東京喰種の上位CZ『有馬貴将ジャッジメント』の成功期待度に設定差があるという新しい解析データを公開し、話題になっています。現時点で確認できている数値と、まだ分かっていないことを整理しました。";
+  "スマスロ東京喰種の上位CZ『有馬貴将ジャッジメント』は、最終ゲームの成立役別突破率と成功期待度（設定1で61.2%、設定6で71.9%）に設定差があります。ちょんぼりすた・なな徹・一撃の3媒体で数値が一致しており、現時点で確認できていることを整理しました。";
 const url = `${SITE_URL}/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic`;
 const heroImage = "/images/articles/tokyo-ghoul-arima-judgment-setting-diff-sns-topic.webp";
 const publishedAt = "2026-12-20";
@@ -77,7 +77,7 @@ export default function TokyoGhoulArimaJudgmentSettingDiffSnsTopicPage() {
           パチスロ解析サイト「ちょんぼりすた」が2026年12月20日、スマスロ東京喰種の機種ページを更新し、上位CZ「有馬貴将ジャッジメント」の成功期待度に設定差があるという解析データを公開しました。公開を伝える投稿はX（旧Twitter）で1,000件を超えるいいねを集めています。
         </p>
         <p>
-          <strong>現時点でこの数値を掲載しているのはちょんぼりすたのみ</strong>で、他の主要解析サイトでの一致は確認できていません。本記事では、公開されている数値と、まだ分かっていないことを分けて整理します。
+          <strong>その後、なな徹（2026年12月21日更新）・一撃（2026年12月24日更新）も同じ数値を掲載</strong>しており、現時点で3媒体の数値が一致しています。本記事では、公開されている数値と、まだ分かっていないことを分けて整理します。
         </p>
 
         <div className="article-link-box">
@@ -121,13 +121,13 @@ export default function TokyoGhoulArimaJudgmentSettingDiffSnsTopicPage() {
               <tr>
                 <td>確認できていること</td>
                 <td>
-                  ちょんぼりすたが2026年12月20日、有馬貴将ジャッジメントの成功期待度・最終ゲーム「その他」成立時の突破率に設定差があるという解析データを公開したこと
+                  ちょんぼりすたが2026年12月20日に公開した、有馬貴将ジャッジメントの成功期待度・最終ゲーム「その他」成立時の突破率の設定差について、なな徹（12月21日更新）・一撃（12月24日更新）も同じ数値を掲載していること（3媒体一致）
                 </td>
               </tr>
               <tr>
                 <td>まだ確認できていないこと</td>
                 <td>
-                  他の主要解析サイトでの同数値の一致／メーカー公式による裏付け／実戦サンプルでの再現性
+                  メーカー公式による裏付け／実戦サンプルでの再現性
                 </td>
               </tr>
             </tbody>
@@ -138,12 +138,12 @@ export default function TokyoGhoulArimaJudgmentSettingDiffSnsTopicPage() {
         <p>
           この情報は、有馬貴将ジャッジメントの最終ゲームで「その他」の小役が成立した1回の結果だけで設定を判別できるというものではありません。解析サイト側も、サンプルを重ねた上での参考材料の一つという位置づけで紹介しています。当サイトの
           <Link href="/machines/tokyo-ghoul">機種ページ</Link>
-          にも、単独媒体の情報である旨を明記したうえで判別方法の一つとして追記しています。他の解析サイトでの一致や、公式発表が確認でき次第、本記事と機種ページを更新します。
+          にも、3媒体一致の情報として判別方法の一つに追記しています。メーカー公式の裏付けや実戦サンプルでの再現性が確認でき次第、本記事と機種ページを更新します。
         </p>
 
         <WanchankunComment>
           <span className="wanchankun-comment-para">
-            有馬貴将ジャッジメントの成功期待度に設定差があるなんて、新しい判別材料が増えて嬉しいワン！でもまだちょんぼりすたさんだけの情報だから、他のサイトでも同じ数字が出るか、続報を待とうね。
+            有馬貴将ジャッジメントの成功期待度に設定差があるなんて、新しい判別材料が増えて嬉しいワン！ちょんぼりすたさんに続いて、なな徹さん・一撃さんでも同じ数字が出ているから、解析としての確度は高めだよ。
           </span>
           <span className="wanchankun-comment-para">
             みんなは有馬貴将ジャッジメント、成功した？失敗した？
@@ -183,7 +183,7 @@ export default function TokyoGhoulArimaJudgmentSettingDiffSnsTopicPage() {
 
         <h2>参考情報</h2>
         <p className="section-note">
-          本記事は、以下のXポスト・解析サイトを参考に作成しました。数値はちょんぼりすたの解析情報であり、メーカー公式の発表ではありません。
+          本記事は、以下のXポスト・解析サイトを参考に作成しました。数値はちょんぼりすた・なな徹・一撃の3媒体で一致している解析情報であり、メーカー公式の発表ではありません。
         </p>
         <ul>
           <li>
@@ -202,6 +202,24 @@ export default function TokyoGhoulArimaJudgmentSettingDiffSnsTopicPage() {
               rel="noopener noreferrer nofollow"
             >
               ちょんぼりすた：L東京喰種 スロット解析（有馬貴将ジャッジメントの成功期待度）
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://nana-press.com/kaiseki/machine/889/27266/"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+            >
+              なな徹：有馬貴将ジャッジメントの成功抽選・失敗後の挙動（2026年12月21日更新）
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://1geki.jp/slot/l_tokyoghoul/91/"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+            >
+              一撃：有馬貴将ジャッジメント（上位チャレンジ）の抽選と恩恵（2026年12月24日更新）
             </a>
           </li>
         </ul>
