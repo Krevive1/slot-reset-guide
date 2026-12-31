@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "2026-furikaeri-yoku-yomareta-top5",
+    title: "2026年振り返り｜ワンチャンくんでよく読まれたパチスロ記事TOP5",
+    description:
+      "2026年にワンチャンくんでよく読まれた記事を、アクセス数の多い順に5本紹介します。モンキーターンREDの導入日、獣王や東京喰種の冷遇説、バジリスク4の設定差の話題などを振り返ります。",
+    category: "column",
+    publishedAt: "2026-12-31",
+    heroImage: "/images/articles/2026-furikaeri-yoku-yomareta-top5.webp",
+  },
+  {
     slug: "koihime2-comiket109-tenji-sns-topic",
     title: "スマスロ戦国†恋姫2がコミケ109で最速展示｜藤商事が公式告知",
     description:
