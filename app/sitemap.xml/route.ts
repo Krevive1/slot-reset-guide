@@ -65,6 +65,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/articles/2026-furikaeri-yoku-yomareta-top5", lastModified: "2026-12-31", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/pachislot-taisho-2026-kabaneri-sns-topic", lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/garo-freeze-isomaru-sns-topic", lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.5 },
+  { path: "/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic", lastModified: "2027-01-02", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/twin-angel-2-setting-analysis-update-sns-topic", lastModified: "2026-12-23", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/maou-gakuin-futekigousha-kentei-sns-topic", lastModified: "2026-12-12", changeFrequency: "weekly", priority: 0.5 },
   { path: "/articles/tokyo-ghoul-2nd-anniversary-panel-sns-topic", lastModified: "2026-11-25", changeFrequency: "monthly", priority: 0.5 },

@@ -46,6 +46,15 @@ export const ARTICLE_CATEGORY_INFO: Record<
 // 本文は各記事の app/articles/<slug>/page.tsx に独立して存在し、ここでは一覧表示用のメタデータだけを管理する。
 export const articles: ArticleMeta[] = [
   {
+    slug: "maruhan-shinjuku-toho-ganjitsu-degami-sns-topic",
+    title: "マルハン新宿東宝ビル店、元日の総差枚約189万枚｜664台の出玉データがSNSで話題",
+    description:
+      "2027年1月1日、マルハン新宿東宝ビル店の全664台分の公開台データが集計アカウントの投稿でXで話題になっています。総差枚+1,895,500枚・勝率524/664（約78.9%）という結果と、話題になった機種を整理します。「全台が設定6だった」という情報はSNS上の推測であり、店舗側の公式発表ではありません。",
+    category: "petit-news",
+    publishedAt: "2027-01-02",
+    heroImage: "/images/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic.webp",
+  },
+  {
     slug: "2026-furikaeri-yoku-yomareta-top5",
     title: "2026年振り返り｜ワンチャンくんでよく読まれたパチスロ記事TOP5",
     description:

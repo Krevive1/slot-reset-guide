@@ -47,6 +47,10 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/basilisk-4-shonichi-data-sns-topic",
         label: "導入初日の大量データが話題｜ある店舗の推定設定6情報と94店の天井狙い目試算",
       },
+      {
+        href: "/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic",
+        label: "マルハン新宿東宝ビル店の元日664台データが話題｜総差枚約189万枚",
+      },
     ],
   },
   "monkey-turn-v": {
@@ -206,10 +210,22 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
         href: "/articles/ryodai-2026-sns-topic",
         label: "「2026年の良台は？」がXで話題｜挙がった機種と賛否を整理",
       },
+      {
+        href: "/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic",
+        label: "マルハン新宿東宝ビル店の元日664台データが話題｜総差枚約189万枚",
+      },
     ],
   },
   "super-rio-ace-2": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
-  "million-god-kamigami-no-kiseki": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
+  "million-god-kamigami-no-kiseki": {
+    offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
+    relatedReadings: [
+      {
+        href: "/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic",
+        label: "マルハン新宿東宝ビル店の元日664台データが話題｜総差枚約189万枚",
+      },
+    ],
+  },
   "tacoslot": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   "yabachiba": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
   "yajikita-dochuki-mairu": { offerIds: ["soundcoreLiberty4", "mobileBatteryCable"] },
@@ -332,6 +348,12 @@ export const machineAffiliatePlacements: Record<string, MachineAffiliatePlacemen
   "karakuri-circus-2": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
     originalWorkOfferIds: ["bookwalkerKarakuriCircus"],
+    relatedReadings: [
+      {
+        href: "/articles/maruhan-shinjuku-toho-ganjitsu-degami-sns-topic",
+        label: "マルハン新宿東宝ビル店の元日664台データが話題｜総差枚約189万枚",
+      },
+    ],
   },
   "kyokou-suiri": {
     offerIds: ["soundcoreLiberty4", "mobileBatteryCable"],
