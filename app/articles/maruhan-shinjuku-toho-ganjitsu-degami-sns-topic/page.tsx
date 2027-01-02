@@ -97,7 +97,7 @@ export default function MaruhanShinjukuTohoGanjitsuDegamiSnsTopicPage() {
           authorName="スロレポ"
         />
         <p className="section-note">
-          元日はホールが「御祝儀営業」として設定を奮発する傾向が毎年話題になりますが、664台という台数規模と勝率8割近くという結果の大きさから、今回は特に大きな反響になっています。
+          元日のホール営業はSNSで注目されやすい話題ですが、664台という台数規模と勝率8割近くという結果の大きさから、今回は特に大きな反響になっています。
         </p>
 
         <h2>当サイトで扱う機種の結果（平均差枚、上位から抜粋）</h2>
